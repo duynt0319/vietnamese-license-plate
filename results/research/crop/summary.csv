@@ -1,0 +1,7 @@
+﻿method,scope,ground_truth,predictions,matched,exact,edits,characters,localization_recall,character_accuracy,character_matches,substitutions,deletions,insertions,localization_precision,false_positives,false_negatives,mean_matched_iou,mean_best_gt_iou,plate_exact_match,character_error_rate,mean_ms,median_ms,p95_ms
+classical,crop,10,,,2,47,80,,0.425,34,20,26,1,,,,,,0.2,0.5875,2.744720014743507,2.5359000428579748,3.9604549645446236
+pretrained_raw,crop,10,,,6,26,80,,0.675,54,4,22,0,,,,,,0.6,0.325,916.4862000034191,812.000949983485,1413.2396849978243
+pretrained_full,crop,10,,,6,26,80,,0.675,54,4,22,0,,,,,,0.6,0.325,1183.1714699976146,1041.8491999735124,1824.9050000216805
+pretrained_no_equalize,crop,10,,,6,26,80,,0.675,54,4,22,0,,,,,,0.6,0.325,1747.6869400124997,1983.4629500401206,2442.6988550811075
+pretrained_no_closing,crop,10,,,6,26,80,,0.675,54,4,22,0,,,,,,0.6,0.325,2208.4477100055665,2117.755550018046,3647.128330054692
+pretrained_fixed128,crop,10,,,6,26,80,,0.675,54,4,22,0,,,,,,0.6,0.325,2168.5372700099833,1892.6369000109844,3351.7496850632583

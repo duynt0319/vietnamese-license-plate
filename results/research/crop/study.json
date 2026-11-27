@@ -1,0 +1,4418 @@
+{
+  "created_at_utc": "2026-11-27T19:13:16.020727+00:00",
+  "scope": "crop",
+  "source_manifest": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\ocr\\validation.json",
+  "source_manifest_sha256": "2c5281e1e28a66342cf0a9822c1585f25cc86633abbff90d77308fd690b006f9",
+  "selected_manifest_sha256": "0d8e1413fd0156ef307f88463a54e84167be5f0b42a899a200a1388b5c88853e",
+  "seed": 42,
+  "requested_images": 10,
+  "selected_images": 10,
+  "warmup_per_method": 1,
+  "baseline_model_sha256": "f01add8e86465a3669a2ff6c5ab412d941b2bd0e780bd9b3d7a38f5b2c993a24",
+  "baseline_config": {
+    "clahe": false,
+    "adaptive": false,
+    "morphology": true,
+    "max_width": 1280,
+    "gaussian_kernel": 3,
+    "clahe_clip": 2.0,
+    "clahe_grid": 8,
+    "adaptive_block": 31,
+    "adaptive_constant": 9.0,
+    "plate_height": 120,
+    "min_candidate_width": 40,
+    "min_candidate_height": 15,
+    "min_plate_ratio": 0.8,
+    "max_plate_ratio": 6.5,
+    "max_candidates": 30,
+    "nms_iou": 0.35,
+    "min_character_height": 0.18,
+    "max_character_height": 0.95,
+    "min_character_area": 15
+  },
+  "pretrained_model_sha256": {
+    "plate-detector.onnx": "c3c1026ca7d0585dd88084d68182dd897113712fa734ae1557ca70174440c076",
+    "ocr-det.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "ocr-rec.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "environment": {
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "versions": {
+      "scikit-learn": "1.9.1",
+      "onnxruntime": "1.32.0",
+      "rapidocr": "3.10.0"
+    },
+    "opencv_threads": 1
+  },
+  "leakage_checks": {
+    "available": true,
+    "metadata_sha256": "e5698e5bfe007bd84ca623b48b9f2445a54478e1077b21f2a7593ce3e8ae44b5",
+    "note": "Explicit plate identities/source hashes only; near duplicates remain unverified"
+  },
+  "pretrained_runtime": {
+    "provider": "CPUExecutionProvider",
+    "intra_op_threads": 2,
+    "inter_op_threads": 1,
+    "detector_threshold": 0.35,
+    "ocr_text_score": 0.3,
+    "acceptance_confidence": 0.78
+  },
+  "source_sha256": {
+    "experiments.py": "35428f43212bded80e929e9ac8d39ce83644ed7bc89f35760c3f1403903be4a8",
+    "pretrained.py": "a481a6fa61a6d3f0917714890d498990dde4482c89241c9f7f57f2c21d97a716",
+    "otsu.py": "05dc763ba1f8cac4ad7fb4b344f5901ddbba48ced4b315f84123d7a20348a95d",
+    "pipeline.py": "8647af02ba462703b46d9355fc2a93feba5b4f34b927e9ec7c714d68abfe0b36",
+    "recognition.py": "ebf3620f96ec22768fddf746fcbfcf14297ba43ff81bc49910cff8eeafa8d954",
+    "evaluation.py": "3e7c9d4e3efaf9df100f347290844db7039b968944f49367797f6e60e7ace833"
+  },
+  "excluded_known_train_overlap": [],
+  "metric_definitions": {
+    "character_accuracy": "Matched reference characters / reference characters after Levenshtein alignment",
+    "CER": "(substitutions + deletions + insertions) / reference characters; may exceed 1",
+    "full_plate_accuracy": "Exact normalized string / all GT plates, including misses",
+    "normalization": "Uppercase, remove whitespace, dot, hyphen and slash; retain Đ",
+    "matching": "Maximum-cardinality bbox matching, then IoU; threshold 0.5; never text"
+  },
+  "timing": "Each method runs independently, includes detection for full images and all candidates; excludes file I/O, model loading and UI",
+  "notes": [
+    "Pretrained pretraining-corpus overlap is unknown; no project fine-tuning.",
+    "Rows rejected by segmentation/OCR are still scored as failures.",
+    "Confidence/format flags do not remove predictions from recognition metrics.",
+    "Crop-only OCR data cannot measure plate detection or full-scene end-to-end performance."
+  ],
+  "reports": [
+    {
+      "method": "classical",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 2,
+        "edits": 47,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.425,
+        "character_matches": 34,
+        "substitutions": 20,
+        "deletions": 26,
+        "insertions": 1,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.2,
+        "character_error_rate": 0.5875,
+        "mean_ms": 2.744720014743507,
+        "median_ms": 2.5359000428579748,
+        "p95_ms": 3.9604549645446236
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "elapsed_ms": 4.072099924087524,
+          "predictions_detail": [
+            {
+              "text": "3004253T",
+              "predicted_characters": [
+                "3",
+                "0",
+                "0",
+                "4",
+                "2",
+                "5",
+                "3",
+                "T"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 8,
+              "character_boxes": [
+                [
+                  25,
+                  67,
+                  21,
+                  36
+                ],
+                [
+                  47,
+                  60,
+                  21,
+                  36
+                ],
+                [
+                  67,
+                  51,
+                  24,
+                  41
+                ],
+                [
+                  104,
+                  43,
+                  18,
+                  36
+                ],
+                [
+                  124,
+                  36,
+                  20,
+                  39
+                ],
+                [
+                  144,
+                  31,
+                  19,
+                  34
+                ],
+                [
+                  166,
+                  22,
+                  17,
+                  37
+                ],
+                [
+                  196,
+                  2,
+                  11,
+                  48
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 4.072099924087524,
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 2,
+          "insertions": 0,
+          "elapsed_ms": 1.5333000337705016,
+          "predictions_detail": [
+            {
+              "text": "718179",
+              "predicted_characters": [
+                "7",
+                "1",
+                "8",
+                "1",
+                "7",
+                "9"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 6,
+              "character_boxes": [
+                [
+                  27,
+                  16,
+                  18,
+                  43
+                ],
+                [
+                  114,
+                  16,
+                  13,
+                  42
+                ],
+                [
+                  27,
+                  67,
+                  17,
+                  41
+                ],
+                [
+                  58,
+                  68,
+                  12,
+                  40
+                ],
+                [
+                  83,
+                  66,
+                  18,
+                  42
+                ],
+                [
+                  112,
+                  67,
+                  17,
+                  40
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 1.5333000337705016,
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 3,
+          "deletions": 5,
+          "insertions": 0,
+          "elapsed_ms": 3.3358000218868256,
+          "predictions_detail": [
+            {
+              "text": "K41",
+              "predicted_characters": [
+                "K",
+                "4",
+                "1"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 3,
+              "character_boxes": [
+                [
+                  0,
+                  0,
+                  11,
+                  33
+                ],
+                [
+                  0,
+                  34,
+                  10,
+                  31
+                ],
+                [
+                  67,
+                  44,
+                  12,
+                  31
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 3.3358000218868256,
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 2.1579000167548656,
+          "predictions_detail": [
+            {
+              "text": "6",
+              "predicted_characters": [
+                "6"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 1,
+              "character_boxes": [
+                [
+                  7,
+                  41,
+                  28,
+                  77
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 2.1579000167548656,
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 2,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "elapsed_ms": 1.9955000607296824,
+          "predictions_detail": [
+            {
+              "text": "LD1101",
+              "predicted_characters": [
+                "L",
+                "D",
+                "1",
+                "1",
+                "0",
+                "1"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 6,
+              "character_boxes": [
+                [
+                  87,
+                  43,
+                  14,
+                  37
+                ],
+                [
+                  112,
+                  57,
+                  15,
+                  24
+                ],
+                [
+                  155,
+                  48,
+                  5,
+                  37
+                ],
+                [
+                  160,
+                  58,
+                  10,
+                  30
+                ],
+                [
+                  271,
+                  72,
+                  15,
+                  28
+                ],
+                [
+                  312,
+                  73,
+                  9,
+                  47
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 1.9955000607296824,
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1.7920000245794654,
+          "predictions_detail": [
+            {
+              "text": "60A00986",
+              "predicted_characters": [
+                "6",
+                "0",
+                "A",
+                "0",
+                "0",
+                "9",
+                "8",
+                "6"
+              ],
+              "polarity_inverted": true,
+              "status": "recognized",
+              "character_count": 8,
+              "character_boxes": [
+                [
+                  67,
+                  12,
+                  25,
+                  41
+                ],
+                [
+                  95,
+                  13,
+                  26,
+                  41
+                ],
+                [
+                  124,
+                  16,
+                  23,
+                  40
+                ],
+                [
+                  28,
+                  58,
+                  26,
+                  41
+                ],
+                [
+                  55,
+                  58,
+                  27,
+                  43
+                ],
+                [
+                  85,
+                  61,
+                  26,
+                  41
+                ],
+                [
+                  126,
+                  64,
+                  27,
+                  41
+                ],
+                [
+                  155,
+                  65,
+                  27,
+                  43
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 1.7920000245794654,
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2.6656000409275293,
+          "predictions_detail": [
+            {
+              "text": "AD5497",
+              "predicted_characters": [
+                "A",
+                "D",
+                "5",
+                "4",
+                "9",
+                "7"
+              ],
+              "polarity_inverted": true,
+              "status": "recognized",
+              "character_count": 6,
+              "character_boxes": [
+                [
+                  42,
+                  20,
+                  15,
+                  37
+                ],
+                [
+                  60,
+                  21,
+                  16,
+                  38
+                ],
+                [
+                  15,
+                  63,
+                  18,
+                  38
+                ],
+                [
+                  35,
+                  65,
+                  16,
+                  38
+                ],
+                [
+                  65,
+                  66,
+                  16,
+                  39
+                ],
+                [
+                  84,
+                  68,
+                  17,
+                  40
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 2.6656000409275293,
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 2,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2.40620004478842,
+          "predictions_detail": [
+            {
+              "text": "73669S396",
+              "predicted_characters": [
+                "7",
+                "3",
+                "6",
+                "6",
+                "9",
+                "S",
+                "3",
+                "9",
+                "6"
+              ],
+              "polarity_inverted": true,
+              "status": "recognized",
+              "character_count": 9,
+              "character_boxes": [
+                [
+                  0,
+                  0,
+                  23,
+                  24
+                ],
+                [
+                  47,
+                  12,
+                  21,
+                  33
+                ],
+                [
+                  59,
+                  3,
+                  18,
+                  29
+                ],
+                [
+                  24,
+                  30,
+                  29,
+                  40
+                ],
+                [
+                  37,
+                  79,
+                  20,
+                  31
+                ],
+                [
+                  48,
+                  67,
+                  20,
+                  31
+                ],
+                [
+                  60,
+                  55,
+                  18,
+                  29
+                ],
+                [
+                  72,
+                  41,
+                  19,
+                  30
+                ],
+                [
+                  81,
+                  30,
+                  20,
+                  29
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 2.40620004478842,
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 5,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 3,
+          "substitutions": 3,
+          "deletions": 2,
+          "insertions": 0,
+          "elapsed_ms": 3.664799965918064,
+          "predictions_detail": [
+            {
+              "text": "290126",
+              "predicted_characters": [
+                "2",
+                "9",
+                "0",
+                "1",
+                "2",
+                "6"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 6,
+              "character_boxes": [
+                [
+                  54,
+                  10,
+                  17,
+                  55
+                ],
+                [
+                  74,
+                  10,
+                  18,
+                  55
+                ],
+                [
+                  93,
+                  10,
+                  18,
+                  55
+                ],
+                [
+                  140,
+                  23,
+                  7,
+                  69
+                ],
+                [
+                  28,
+                  75,
+                  18,
+                  38
+                ],
+                [
+                  47,
+                  75,
+                  20,
+                  38
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 3.664799965918064,
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 2,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 3.8240000139921904,
+          "predictions_detail": [
+            {
+              "text": "11",
+              "predicted_characters": [
+                "1",
+                "1"
+              ],
+              "polarity_inverted": false,
+              "status": "recognized",
+              "character_count": 2,
+              "character_boxes": [
+                [
+                  61,
+                  57,
+                  8,
+                  33
+                ],
+                [
+                  70,
+                  65,
+                  8,
+                  24
+                ]
+              ],
+              "rectified": false,
+              "rectification_status": "fallback_no_valid_corners",
+              "elapsed_ms": 3.8240000139921904,
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "pretrained_raw",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 6,
+        "edits": 26,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.675,
+        "character_matches": 54,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.6,
+        "character_error_rate": 0.325,
+        "mean_ms": 916.4862000034191,
+        "median_ms": 812.000949983485,
+        "p95_ms": 1413.2396849978243
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 7,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1050.1169000053778,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ],
+              "backend": "pretrained",
+              "text": "30M4253",
+              "raw_text": "30M-4253",
+              "confidence": 0.98916,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "30M-4253"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    2.0,
+                    103.0
+                  ],
+                  [
+                    320.0,
+                    0.0
+                  ],
+                  [
+                    343.0,
+                    108.0
+                  ],
+                  [
+                    36.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 7,
+              "elapsed_ms": 1050.1090000616387,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 820.594200049527,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ],
+              "backend": "pretrained",
+              "text": "72X18179",
+              "raw_text": "72-X1-8179",
+              "confidence": 0.99895,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72-X1",
+                "8179"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    19.0,
+                    7.0
+                  ],
+                  [
+                    242.0,
+                    4.0
+                  ],
+                  [
+                    243.0,
+                    116.0
+                  ],
+                  [
+                    21.0,
+                    119.0
+                  ]
+                ],
+                [
+                  [
+                    15.0,
+                    90.0
+                  ],
+                  [
+                    241.0,
+                    85.0
+                  ],
+                  [
+                    244.0,
+                    195.0
+                  ],
+                  [
+                    17.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 820.5847999779508,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 803.4076999174431,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ],
+              "backend": "pretrained",
+              "text": "51608099",
+              "raw_text": "516-080.99",
+              "confidence": 0.59798,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "516-080.99"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    7.0,
+                    0.0
+                  ],
+                  [
+                    257.0,
+                    93.0
+                  ],
+                  [
+                    239.0,
+                    197.0
+                  ],
+                  [
+                    0.0,
+                    99.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 803.3993999706581,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 9,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 1,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 786.4871000638232,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ],
+              "backend": "pretrained",
+              "text": "W",
+              "raw_text": "W",
+              "confidence": 0.47762,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "W"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 1,
+              "elapsed_ms": 786.4733999595046,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1699.0511999465525,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ],
+              "backend": "pretrained",
+              "text": "72LD00470",
+              "raw_text": "72LD-004.70",
+              "confidence": 0.99455,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72LD-004.70"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    449.0,
+                    33.0
+                  ],
+                  [
+                    449.0,
+                    167.0
+                  ],
+                  [
+                    0.0,
+                    138.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 1699.0419999929145,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1063.9145000604913,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ],
+              "backend": "pretrained",
+              "text": "60A00986",
+              "raw_text": "60A-009.86",
+              "confidence": 0.99367,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60A",
+                "009.86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    77.0,
+                    0.0
+                  ],
+                  [
+                    333.0,
+                    4.0
+                  ],
+                  [
+                    331.0,
+                    112.0
+                  ],
+                  [
+                    75.0,
+                    106.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    65.0
+                  ],
+                  [
+                    350.0,
+                    84.0
+                  ],
+                  [
+                    350.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    186.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1063.906199997291,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 709.5411999616772,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ],
+              "backend": "pretrained",
+              "text": "AD5497",
+              "raw_text": "AD-5497",
+              "confidence": 0.99061,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "AD",
+                "5497"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    50.0,
+                    20.0
+                  ],
+                  [
+                    147.0,
+                    16.0
+                  ],
+                  [
+                    151.0,
+                    107.0
+                  ],
+                  [
+                    54.0,
+                    112.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    81.0
+                  ],
+                  [
+                    195.0,
+                    98.0
+                  ],
+                  [
+                    186.0,
+                    198.0
+                  ],
+                  [
+                    0.0,
+                    180.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 6,
+              "elapsed_ms": 709.5330998999998,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 887.5439000548795,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ],
+              "backend": "pretrained",
+              "text": "60B100196",
+              "raw_text": "60-B1001.96",
+              "confidence": 0.98305,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60-B1001.96"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    103.0,
+                    0.0
+                  ],
+                  [
+                    166.0,
+                    32.0
+                  ],
+                  [
+                    63.0,
+                    141.0
+                  ]
+                ],
+                [
+                  [
+                    25.0,
+                    148.0
+                  ],
+                  [
+                    153.0,
+                    22.0
+                  ],
+                  [
+                    210.0,
+                    77.0
+                  ],
+                  [
+                    82.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 887.5353999901563,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 648.2226999942213,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ],
+              "backend": "pretrained",
+              "text": null,
+              "raw_text": null,
+              "confidence": 0.0,
+              "accepted": false,
+              "status": "no_text",
+              "rows": [],
+              "text_boxes": [],
+              "used_preprocessing": false,
+              "character_count": 0,
+              "elapsed_ms": 648.2148000504822,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 695.9825999801978,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ],
+              "backend": "pretrained",
+              "text": "86",
+              "raw_text": "86",
+              "confidence": 0.55971,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    188.0
+                  ],
+                  [
+                    0.0,
+                    195.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 2,
+              "elapsed_ms": 695.9745000349358,
+              "candidate_id": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "pretrained_full",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 6,
+        "edits": 26,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.675,
+        "character_matches": 54,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.6,
+        "character_error_rate": 0.325,
+        "mean_ms": 1183.1714699976146,
+        "median_ms": 1041.8491999735124,
+        "p95_ms": 1824.9050000216805
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 7,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1476.736299926415,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ],
+              "backend": "pretrained",
+              "text": "30M4253",
+              "raw_text": "30M-4253",
+              "confidence": 0.98916,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "30M-4253"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    2.0,
+                    103.0
+                  ],
+                  [
+                    320.0,
+                    0.0
+                  ],
+                  [
+                    343.0,
+                    108.0
+                  ],
+                  [
+                    36.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 7,
+              "elapsed_ms": 1476.7277999781072,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1521.1477000266314,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ],
+              "backend": "pretrained",
+              "text": "72X18179",
+              "raw_text": "72-X1-8179",
+              "confidence": 0.99895,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72-X1",
+                "8179"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    19.0,
+                    7.0
+                  ],
+                  [
+                    242.0,
+                    4.0
+                  ],
+                  [
+                    243.0,
+                    116.0
+                  ],
+                  [
+                    21.0,
+                    119.0
+                  ]
+                ],
+                [
+                  [
+                    15.0,
+                    90.0
+                  ],
+                  [
+                    241.0,
+                    85.0
+                  ],
+                  [
+                    244.0,
+                    195.0
+                  ],
+                  [
+                    17.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1521.1359000531957,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1081.2503999331966,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ],
+              "backend": "pretrained",
+              "text": "51608099",
+              "raw_text": "516-080.99",
+              "confidence": 0.59798,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "516-080.99"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    7.0,
+                    0.0
+                  ],
+                  [
+                    257.0,
+                    93.0
+                  ],
+                  [
+                    239.0,
+                    197.0
+                  ],
+                  [
+                    0.0,
+                    99.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1081.240399973467,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 9,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 1,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 793.1377999484539,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ],
+              "backend": "pretrained",
+              "text": "W",
+              "raw_text": "W",
+              "confidence": 0.47762,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "W"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 1,
+              "elapsed_ms": 793.1273999856785,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2073.433700017631,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ],
+              "backend": "pretrained",
+              "text": "72LD00470",
+              "raw_text": "72LD-004.70",
+              "confidence": 0.99455,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72LD-004.70"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    449.0,
+                    33.0
+                  ],
+                  [
+                    449.0,
+                    167.0
+                  ],
+                  [
+                    0.0,
+                    138.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 2073.426000075415,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1357.387199997902,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ],
+              "backend": "pretrained",
+              "text": "60A00986",
+              "raw_text": "60A-009.86",
+              "confidence": 0.99367,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60A",
+                "009.86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    77.0,
+                    0.0
+                  ],
+                  [
+                    333.0,
+                    4.0
+                  ],
+                  [
+                    331.0,
+                    112.0
+                  ],
+                  [
+                    75.0,
+                    106.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    65.0
+                  ],
+                  [
+                    350.0,
+                    84.0
+                  ],
+                  [
+                    350.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    186.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1357.3777000419796,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 866.1551000550389,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ],
+              "backend": "pretrained",
+              "text": "AD5497",
+              "raw_text": "AD-5497",
+              "confidence": 0.99061,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "AD",
+                "5497"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    50.0,
+                    20.0
+                  ],
+                  [
+                    147.0,
+                    16.0
+                  ],
+                  [
+                    151.0,
+                    107.0
+                  ],
+                  [
+                    54.0,
+                    112.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    81.0
+                  ],
+                  [
+                    195.0,
+                    98.0
+                  ],
+                  [
+                    186.0,
+                    198.0
+                  ],
+                  [
+                    0.0,
+                    180.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 6,
+              "elapsed_ms": 866.1462999880314,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 856.877600075677,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ],
+              "backend": "pretrained",
+              "text": "60B100196",
+              "raw_text": "60-B1001.96",
+              "confidence": 0.98305,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60-B1001.96"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    103.0,
+                    0.0
+                  ],
+                  [
+                    166.0,
+                    32.0
+                  ],
+                  [
+                    63.0,
+                    141.0
+                  ]
+                ],
+                [
+                  [
+                    25.0,
+                    148.0
+                  ],
+                  [
+                    153.0,
+                    22.0
+                  ],
+                  [
+                    210.0,
+                    77.0
+                  ],
+                  [
+                    82.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 856.8688000086695,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 1002.4480000138283,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ],
+              "backend": "pretrained",
+              "text": null,
+              "raw_text": null,
+              "confidence": 0.0,
+              "accepted": false,
+              "status": "no_text",
+              "rows": [],
+              "text_boxes": [],
+              "used_preprocessing": false,
+              "character_count": 0,
+              "elapsed_ms": 1002.4375000502914,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 803.1408999813721,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ],
+              "backend": "pretrained",
+              "text": "86",
+              "raw_text": "86",
+              "confidence": 0.55971,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    188.0
+                  ],
+                  [
+                    0.0,
+                    195.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 2,
+              "elapsed_ms": 803.1321000307798,
+              "candidate_id": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "pretrained_no_equalize",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 6,
+        "edits": 26,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.675,
+        "character_matches": 54,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.6,
+        "character_error_rate": 0.325,
+        "mean_ms": 1747.6869400124997,
+        "median_ms": 1983.4629500401206,
+        "p95_ms": 2442.6988550811075
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 7,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1351.7023000167683,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ],
+              "backend": "pretrained",
+              "text": "30M4253",
+              "raw_text": "30M-4253",
+              "confidence": 0.99192,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "30M-4253"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    342.0,
+                    0.0
+                  ],
+                  [
+                    343.0,
+                    124.0
+                  ],
+                  [
+                    11.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": true,
+              "character_count": 7,
+              "elapsed_ms": 1351.693799952045,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1001.058999914676,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ],
+              "backend": "pretrained",
+              "text": "72X18179",
+              "raw_text": "72-X1-8179",
+              "confidence": 0.99895,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72-X1",
+                "8179"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    19.0,
+                    7.0
+                  ],
+                  [
+                    242.0,
+                    4.0
+                  ],
+                  [
+                    243.0,
+                    116.0
+                  ],
+                  [
+                    21.0,
+                    119.0
+                  ]
+                ],
+                [
+                  [
+                    15.0,
+                    90.0
+                  ],
+                  [
+                    241.0,
+                    85.0
+                  ],
+                  [
+                    244.0,
+                    195.0
+                  ],
+                  [
+                    17.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1001.0506000835449,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1024.3977999780327,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ],
+              "backend": "pretrained",
+              "text": "51608099",
+              "raw_text": "516-080.99",
+              "confidence": 0.59798,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "516-080.99"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    7.0,
+                    0.0
+                  ],
+                  [
+                    257.0,
+                    93.0
+                  ],
+                  [
+                    239.0,
+                    197.0
+                  ],
+                  [
+                    0.0,
+                    99.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1024.3908000411466,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 9,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 1,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 867.3094999976456,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ],
+              "backend": "pretrained",
+              "text": "W",
+              "raw_text": "W",
+              "confidence": 0.47762,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "W"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 1,
+              "elapsed_ms": 867.2983000287786,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2387.3941000783816,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ],
+              "backend": "pretrained",
+              "text": "72LD00470",
+              "raw_text": "72LD-004.70",
+              "confidence": 0.99455,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72LD-004.70"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    449.0,
+                    33.0
+                  ],
+                  [
+                    449.0,
+                    167.0
+                  ],
+                  [
+                    0.0,
+                    138.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 2387.3841000022367,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2487.9482000833377,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ],
+              "backend": "pretrained",
+              "text": "60A00986",
+              "raw_text": "60A-009.86",
+              "confidence": 0.99641,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60A",
+                "009.86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    52.0,
+                    0.0
+                  ],
+                  [
+                    276.0,
+                    8.0
+                  ],
+                  [
+                    272.0,
+                    111.0
+                  ],
+                  [
+                    47.0,
+                    101.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    67.0
+                  ],
+                  [
+                    340.0,
+                    88.0
+                  ],
+                  [
+                    332.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    194.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": true,
+              "character_count": 8,
+              "elapsed_ms": 2487.9340999759734,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2022.7272000629455,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ],
+              "backend": "pretrained",
+              "text": "AD5497",
+              "raw_text": "AD-5497",
+              "confidence": 0.99061,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "AD",
+                "5497"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    50.0,
+                    20.0
+                  ],
+                  [
+                    147.0,
+                    16.0
+                  ],
+                  [
+                    151.0,
+                    107.0
+                  ],
+                  [
+                    54.0,
+                    112.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    81.0
+                  ],
+                  [
+                    195.0,
+                    98.0
+                  ],
+                  [
+                    186.0,
+                    198.0
+                  ],
+                  [
+                    0.0,
+                    180.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 6,
+              "elapsed_ms": 2022.713499958627,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2064.162400085479,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ],
+              "backend": "pretrained",
+              "text": "60B100196",
+              "raw_text": "60-B1001.96",
+              "confidence": 0.98305,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60-B1001.96"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    103.0,
+                    0.0
+                  ],
+                  [
+                    166.0,
+                    32.0
+                  ],
+                  [
+                    63.0,
+                    141.0
+                  ]
+                ],
+                [
+                  [
+                    25.0,
+                    148.0
+                  ],
+                  [
+                    153.0,
+                    22.0
+                  ],
+                  [
+                    210.0,
+                    77.0
+                  ],
+                  [
+                    82.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 2064.148999983445,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 2325.9701998904347,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ],
+              "backend": "pretrained",
+              "text": null,
+              "raw_text": null,
+              "confidence": 0.0,
+              "accepted": false,
+              "status": "no_text",
+              "rows": [],
+              "text_boxes": [],
+              "used_preprocessing": false,
+              "character_count": 0,
+              "elapsed_ms": 2325.954800006002,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 1944.1987000172958,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ],
+              "backend": "pretrained",
+              "text": "86",
+              "raw_text": "86",
+              "confidence": 0.55971,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    188.0
+                  ],
+                  [
+                    0.0,
+                    195.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 2,
+              "elapsed_ms": 1944.1847999114543,
+              "candidate_id": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "pretrained_no_closing",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 6,
+        "edits": 26,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.675,
+        "character_matches": 54,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.6,
+        "character_error_rate": 0.325,
+        "mean_ms": 2208.4477100055665,
+        "median_ms": 2117.755550018046,
+        "p95_ms": 3647.128330054692
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 7,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 3074.1765000857413,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ],
+              "backend": "pretrained",
+              "text": "30M4253",
+              "raw_text": "30M-4253",
+              "confidence": 0.98916,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "30M-4253"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    2.0,
+                    103.0
+                  ],
+                  [
+                    320.0,
+                    0.0
+                  ],
+                  [
+                    343.0,
+                    108.0
+                  ],
+                  [
+                    36.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 7,
+              "elapsed_ms": 3074.167300015688,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2128.0975999543443,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ],
+              "backend": "pretrained",
+              "text": "72X18179",
+              "raw_text": "72-X1-8179",
+              "confidence": 0.99895,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72-X1",
+                "8179"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    19.0,
+                    7.0
+                  ],
+                  [
+                    242.0,
+                    4.0
+                  ],
+                  [
+                    243.0,
+                    116.0
+                  ],
+                  [
+                    21.0,
+                    119.0
+                  ]
+                ],
+                [
+                  [
+                    15.0,
+                    90.0
+                  ],
+                  [
+                    241.0,
+                    85.0
+                  ],
+                  [
+                    244.0,
+                    195.0
+                  ],
+                  [
+                    17.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 2128.08589998167,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2107.4135000817478,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ],
+              "backend": "pretrained",
+              "text": "51608099",
+              "raw_text": "516-080.99",
+              "confidence": 0.59798,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "516-080.99"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    7.0,
+                    0.0
+                  ],
+                  [
+                    257.0,
+                    93.0
+                  ],
+                  [
+                    239.0,
+                    197.0
+                  ],
+                  [
+                    0.0,
+                    99.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 2107.3987999698147,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 9,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 1,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 2193.9486999763176,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ],
+              "backend": "pretrained",
+              "text": "W",
+              "raw_text": "W",
+              "confidence": 0.47762,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "W"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 1,
+              "elapsed_ms": 2193.9356999937445,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 4115.90710002929,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ],
+              "backend": "pretrained",
+              "text": "72LD00470",
+              "raw_text": "72LD-004.70",
+              "confidence": 0.99455,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72LD-004.70"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    449.0,
+                    33.0
+                  ],
+                  [
+                    449.0,
+                    167.0
+                  ],
+                  [
+                    0.0,
+                    138.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 4115.893499925733,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2617.339099990204,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ],
+              "backend": "pretrained",
+              "text": "60A00986",
+              "raw_text": "60A-009.86",
+              "confidence": 0.99367,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60A",
+                "009.86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    77.0,
+                    0.0
+                  ],
+                  [
+                    333.0,
+                    4.0
+                  ],
+                  [
+                    331.0,
+                    112.0
+                  ],
+                  [
+                    75.0,
+                    106.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    65.0
+                  ],
+                  [
+                    350.0,
+                    84.0
+                  ],
+                  [
+                    350.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    186.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 2617.3311000457034,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1433.5411000065506,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ],
+              "backend": "pretrained",
+              "text": "AD5497",
+              "raw_text": "AD-5497",
+              "confidence": 0.99061,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "AD",
+                "5497"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    50.0,
+                    20.0
+                  ],
+                  [
+                    147.0,
+                    16.0
+                  ],
+                  [
+                    151.0,
+                    107.0
+                  ],
+                  [
+                    54.0,
+                    112.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    81.0
+                  ],
+                  [
+                    195.0,
+                    98.0
+                  ],
+                  [
+                    186.0,
+                    198.0
+                  ],
+                  [
+                    0.0,
+                    180.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 6,
+              "elapsed_ms": 1433.5338999517262,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1517.9764999775216,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ],
+              "backend": "pretrained",
+              "text": "60B100196",
+              "raw_text": "60-B1001.96",
+              "confidence": 0.98305,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60-B1001.96"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    103.0,
+                    0.0
+                  ],
+                  [
+                    166.0,
+                    32.0
+                  ],
+                  [
+                    63.0,
+                    141.0
+                  ]
+                ],
+                [
+                  [
+                    25.0,
+                    148.0
+                  ],
+                  [
+                    153.0,
+                    22.0
+                  ],
+                  [
+                    210.0,
+                    77.0
+                  ],
+                  [
+                    82.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 1517.9634001106024,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 1592.5672999583185,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ],
+              "backend": "pretrained",
+              "text": null,
+              "raw_text": null,
+              "confidence": 0.0,
+              "accepted": false,
+              "status": "no_text",
+              "rows": [],
+              "text_boxes": [],
+              "used_preprocessing": false,
+              "character_count": 0,
+              "elapsed_ms": 1592.5553999841213,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 1303.5096999956295,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ],
+              "backend": "pretrained",
+              "text": "86",
+              "raw_text": "86",
+              "confidence": 0.55971,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    188.0
+                  ],
+                  [
+                    0.0,
+                    195.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 2,
+              "elapsed_ms": 1303.500899928622,
+              "candidate_id": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "pretrained_fixed128",
+      "summary": {
+        "ground_truth": 10,
+        "predictions": null,
+        "matched": null,
+        "exact": 6,
+        "edits": 26,
+        "characters": 80,
+        "localization_recall": null,
+        "character_accuracy": 0.675,
+        "character_matches": 54,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "localization_precision": null,
+        "false_positives": null,
+        "false_negatives": null,
+        "mean_matched_iou": null,
+        "mean_best_gt_iou": null,
+        "plate_exact_match": 0.6,
+        "character_error_rate": 0.325,
+        "mean_ms": 2168.5372700099833,
+        "median_ms": 1892.6369000109844,
+        "p95_ms": 3351.7496850632583
+      },
+      "images": [
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+          "group_id": "ocr:30M4253",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 7,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 7,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2291.989199933596,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                105,
+                61
+              ],
+              "backend": "pretrained",
+              "text": "30M4253",
+              "raw_text": "30M-4253",
+              "confidence": 0.98916,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "30M-4253"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    2.0,
+                    103.0
+                  ],
+                  [
+                    320.0,
+                    0.0
+                  ],
+                  [
+                    343.0,
+                    108.0
+                  ],
+                  [
+                    36.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 7,
+              "elapsed_ms": 2291.9810001039878,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+          "group_id": "ocr:72X18179",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1870.2092000748962,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                74,
+                58
+              ],
+              "backend": "pretrained",
+              "text": "72X18179",
+              "raw_text": "72-X1-8179",
+              "confidence": 0.99895,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72-X1",
+                "8179"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    19.0,
+                    7.0
+                  ],
+                  [
+                    242.0,
+                    4.0
+                  ],
+                  [
+                    243.0,
+                    116.0
+                  ],
+                  [
+                    21.0,
+                    119.0
+                  ]
+                ],
+                [
+                  [
+                    15.0,
+                    90.0
+                  ],
+                  [
+                    241.0,
+                    85.0
+                  ],
+                  [
+                    244.0,
+                    195.0
+                  ],
+                  [
+                    17.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 1870.1972999842837,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+          "group_id": "ocr:51H08999",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 2,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2216.834199964069,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                43,
+                33
+              ],
+              "backend": "pretrained",
+              "text": "51608099",
+              "raw_text": "516-080.99",
+              "confidence": 0.59798,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "516-080.99"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    7.0,
+                    0.0
+                  ],
+                  [
+                    257.0,
+                    93.0
+                  ],
+                  [
+                    239.0,
+                    197.0
+                  ],
+                  [
+                    0.0,
+                    99.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 2216.824400005862,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+          "group_id": "ocr:59X159644",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 9,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 1,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 1767.9415000602603,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                36,
+                36
+              ],
+              "backend": "pretrained",
+              "text": "W",
+              "raw_text": "W",
+              "confidence": 0.47762,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "W"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 1,
+              "elapsed_ms": 1767.7872000494972,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+          "group_id": "ocr:72LD00470",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 3939.802800072357,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                75,
+                28
+              ],
+              "backend": "pretrained",
+              "text": "72LD00470",
+              "raw_text": "72LD-004.70",
+              "confidence": 0.99455,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "72LD-004.70"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    449.0,
+                    33.0
+                  ],
+                  [
+                    449.0,
+                    167.0
+                  ],
+                  [
+                    0.0,
+                    138.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 3939.7891999688,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+          "group_id": "ocr:60A00986",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 8,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 2633.0181000521407,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                65,
+                37
+              ],
+              "backend": "pretrained",
+              "text": "60A00986",
+              "raw_text": "60A-009.86",
+              "confidence": 0.99367,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60A",
+                "009.86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    77.0,
+                    0.0
+                  ],
+                  [
+                    333.0,
+                    4.0
+                  ],
+                  [
+                    331.0,
+                    112.0
+                  ],
+                  [
+                    75.0,
+                    106.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    65.0
+                  ],
+                  [
+                    350.0,
+                    84.0
+                  ],
+                  [
+                    350.0,
+                    199.0
+                  ],
+                  [
+                    0.0,
+                    186.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 8,
+              "elapsed_ms": 2633.0042000627145,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+          "group_id": "ocr:AD5497",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 6,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 6,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1635.4004999157041,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                40,
+                40
+              ],
+              "backend": "pretrained",
+              "text": "AD5497",
+              "raw_text": "AD-5497",
+              "confidence": 0.99061,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "AD",
+                "5497"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    50.0,
+                    20.0
+                  ],
+                  [
+                    147.0,
+                    16.0
+                  ],
+                  [
+                    151.0,
+                    107.0
+                  ],
+                  [
+                    54.0,
+                    112.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    81.0
+                  ],
+                  [
+                    195.0,
+                    98.0
+                  ],
+                  [
+                    186.0,
+                    198.0
+                  ],
+                  [
+                    0.0,
+                    180.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 6,
+              "elapsed_ms": 1635.3928000899032,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+          "group_id": "ocr:60B100196",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 1,
+          "edits": 0,
+          "characters": 9,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 9,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "elapsed_ms": 1695.4376000212505,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                53,
+                50
+              ],
+              "backend": "pretrained",
+              "text": "60B100196",
+              "raw_text": "60-B1001.96",
+              "confidence": 0.98305,
+              "accepted": true,
+              "status": "recognized",
+              "rows": [
+                "60-B1001.96"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    83.0
+                  ],
+                  [
+                    103.0,
+                    0.0
+                  ],
+                  [
+                    166.0,
+                    32.0
+                  ],
+                  [
+                    63.0,
+                    141.0
+                  ]
+                ],
+                [
+                  [
+                    25.0,
+                    148.0
+                  ],
+                  [
+                    153.0,
+                    22.0
+                  ],
+                  [
+                    210.0,
+                    77.0
+                  ],
+                  [
+                    82.0,
+                    199.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 9,
+              "elapsed_ms": 1695.4304999671876,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+          "group_id": "ocr:29H24722",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 8,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 0,
+          "substitutions": 0,
+          "deletions": 8,
+          "insertions": 0,
+          "elapsed_ms": 1915.0645999470726,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                31,
+                24
+              ],
+              "backend": "pretrained",
+              "text": null,
+              "raw_text": null,
+              "confidence": 0.0,
+              "accepted": false,
+              "status": "no_text",
+              "rows": [],
+              "text_boxes": [],
+              "used_preprocessing": false,
+              "character_count": 0,
+              "elapsed_ms": 1915.053299977444,
+              "candidate_id": 0
+            }
+          ]
+        },
+        {
+          "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+          "group_id": "ocr:30E57662",
+          "plate_index": 0,
+          "ground_truth": 1,
+          "predictions": 1,
+          "matched": 1,
+          "exact": 0,
+          "edits": 7,
+          "characters": 8,
+          "iou_sum": 1.0,
+          "best_gt_iou_sum": 1.0,
+          "recognition_available": true,
+          "character_matches": 1,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 0,
+          "elapsed_ms": 1719.675000058487,
+          "predictions_detail": [
+            {
+              "bbox": [
+                0,
+                0,
+                51,
+                51
+              ],
+              "backend": "pretrained",
+              "text": "86",
+              "raw_text": "86",
+              "confidence": 0.55971,
+              "accepted": false,
+              "status": "recognized",
+              "rows": [
+                "86"
+              ],
+              "text_boxes": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    199.0,
+                    0.0
+                  ],
+                  [
+                    199.0,
+                    188.0
+                  ],
+                  [
+                    0.0,
+                    195.0
+                  ]
+                ]
+              ],
+              "used_preprocessing": false,
+              "character_count": 2,
+              "elapsed_ms": 1719.6597999427468,
+              "candidate_id": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

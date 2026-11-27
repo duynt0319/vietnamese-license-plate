@@ -1,0 +1,242 @@
+[
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+    "group_id": "ocr:30M4253",
+    "source_text": "30M4253",
+    "original_label": "30M 4253",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "0bcb4701b374a47b122aacdd97471981c6b7148dd2f18b4a9e2ad3c6164e0bcd",
+    "width": 105,
+    "height": 61,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          105,
+          61
+        ],
+        "text": "30M4253"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+    "group_id": "ocr:72X18179",
+    "source_text": "72X18179",
+    "original_label": "72X1 8179",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "29deba10343b7aa75daf8b4d14f0d9bdab85b9e2c3983d176736d065ded37a75",
+    "width": 74,
+    "height": 58,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          58
+        ],
+        "text": "72X18179"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+    "group_id": "ocr:51H08999",
+    "source_text": "51H08999",
+    "original_label": "51H 08999",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "731b1ff0c716353a46ddabee432c55982ddfbb3b6d19c31ba81c131797da5fb9",
+    "width": 43,
+    "height": 33,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          43,
+          33
+        ],
+        "text": "51H08999"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+    "group_id": "ocr:59X159644",
+    "source_text": "59X159644",
+    "original_label": "59X1 59644",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "4b0e697c8bf57c8b4d54a1d60a419f2f83e37ea915f3744fcec071e445c477c7",
+    "width": 36,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          36,
+          36
+        ],
+        "text": "59X159644"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+    "group_id": "ocr:72LD00470",
+    "source_text": "72LD00470",
+    "original_label": "72LD 00470",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "0bf118a2d0e21f5ac31e8dac7fd9edd1b50811643dbcd7e5351c00a1b4d32209",
+    "width": 75,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          75,
+          28
+        ],
+        "text": "72LD00470"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+    "group_id": "ocr:60A00986",
+    "source_text": "60A00986",
+    "original_label": "60A 00986",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "d518e0bc0bdc4e7a2ba1d0bb086ecb24be5e142cbb8fe4e3673d123e460be283",
+    "width": 65,
+    "height": 37,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          65,
+          37
+        ],
+        "text": "60A00986"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type5_269.jpg",
+    "group_id": "ocr:AD5497",
+    "source_text": "AD5497",
+    "original_label": "AD 5497",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "d32bbe091d5b755acfd941a4193df3891ec575c747354f88fb680186da149044",
+    "width": 40,
+    "height": 40,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "text": "AD5497"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type6_025.jpg",
+    "group_id": "ocr:60B100196",
+    "source_text": "60B100196",
+    "original_label": "60B1 00196",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "3148096ce08fcb10fd6ec9df01e280f62e3c7259a9b05caf46b9a1f9e985aa19",
+    "width": 53,
+    "height": 50,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          53,
+          50
+        ],
+        "text": "60B100196"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type7_456.jpg",
+    "group_id": "ocr:29H24722",
+    "source_text": "29H24722",
+    "original_label": "29H 24722",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "ac9c3f3a9cc5b8663accdf65447a94ad80603364d5be808b5dad42a7b4b6a709",
+    "width": 31,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          24
+        ],
+        "text": "29H24722"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_576.jpg",
+    "group_id": "ocr:30E57662",
+    "source_text": "30E57662",
+    "original_label": "30E 57662",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "aa5f07e772f6830bf39249587a04670ea3db0e5d5086f2cca08e328920ede82c",
+    "width": 51,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          51,
+          51
+        ],
+        "text": "30E57662"
+      }
+    ],
+    "split": "validation"
+  }
+]

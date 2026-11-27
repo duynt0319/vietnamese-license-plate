@@ -1,0 +1,100 @@
+{
+  "image": "C:\\Users\\viktor.duy\\Downloads\\VNLP_detection\\detection\\two_rows\\9_572_0_36A44114_167_235_223_291.jpg",
+  "image_sha256": "dfb3445f808c87d1dcd02a993c32dde10cc96c34523677b52e4ca0ffbfd889f4",
+  "shape": [
+    480,
+    640,
+    3
+  ],
+  "reference_bbox_from_filename": [
+    167,
+    235,
+    223,
+    291
+  ],
+  "reference_status": "Source filename annotation checked visually; single-image development diagnostic only",
+  "predictions": [
+    {
+      "bbox": [
+        64,
+        138,
+        291,
+        388
+      ],
+      "rank_score": 3827.0,
+      "candidate_id": 0
+    },
+    {
+      "bbox": [
+        512,
+        42,
+        639,
+        190
+      ],
+      "rank_score": 1717.9999999999998,
+      "candidate_id": 1
+    },
+    {
+      "bbox": [
+        435,
+        402,
+        545,
+        422
+      ],
+      "rank_score": 782.0,
+      "candidate_id": 2
+    },
+    {
+      "bbox": [
+        401,
+        114,
+        502,
+        173
+      ],
+      "rank_score": 406.0,
+      "candidate_id": 3
+    },
+    {
+      "bbox": [
+        241,
+        184,
+        321,
+        252
+      ],
+      "rank_score": 359.0,
+      "candidate_id": 4
+    },
+    {
+      "bbox": [
+        545,
+        402,
+        601,
+        422
+      ],
+      "rank_score": 318.0,
+      "candidate_id": 5
+    },
+    {
+      "bbox": [
+        218,
+        359,
+        313,
+        410
+      ],
+      "rank_score": 287.0,
+      "candidate_id": 6
+    },
+    {
+      "bbox": [
+        288,
+        351,
+        332,
+        379
+      ],
+      "rank_score": 114.99999999999999,
+      "candidate_id": 7
+    }
+  ],
+  "best_iou": 0.05525991189427313,
+  "pipeline_sha256": "2ed2f985301651144ec6c59e1d01bde3c22dce3cade7b1fc6f57c33b25f966b1"
+}

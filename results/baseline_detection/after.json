@@ -1,0 +1,118 @@
+{
+  "image": "C:\\Users\\viktor.duy\\Downloads\\VNLP_detection\\detection\\two_rows\\9_572_0_36A44114_167_235_223_291.jpg",
+  "image_sha256": "dfb3445f808c87d1dcd02a993c32dde10cc96c34523677b52e4ca0ffbfd889f4",
+  "shape": [
+    480,
+    640,
+    3
+  ],
+  "reference_bbox_from_filename": [
+    167,
+    235,
+    223,
+    291
+  ],
+  "reference_status": "Source filename annotation checked visually; single-image development diagnostic only",
+  "predictions": [
+    {
+      "bbox": [
+        165,
+        234,
+        222,
+        291
+      ],
+      "rank_score": 8.819808818139306,
+      "character_regions": 8,
+      "layout": "two_rows",
+      "candidate_id": 0
+    }
+  ],
+  "proposal_count": 46,
+  "validated_count": 5,
+  "best_iou": 0.9319213313161876,
+  "pipeline_sha256": "8647af02ba462703b46d9355fc2a93feba5b4f34b927e9ec7c714d68abfe0b36",
+  "recognition_diagnostic": [
+    {
+      "bbox": [
+        165,
+        234,
+        222,
+        291
+      ],
+      "rank_score": 8.819808818139306,
+      "character_regions": 8,
+      "layout": "two_rows",
+      "candidate_id": 0,
+      "text": "36A44114",
+      "predicted_characters": [
+        "3",
+        "6",
+        "A",
+        "4",
+        "4",
+        "1",
+        "1",
+        "4"
+      ],
+      "polarity_inverted": false,
+      "status": "recognized",
+      "character_count": 8,
+      "character_boxes": [
+        [
+          42,
+          9,
+          16,
+          40
+        ],
+        [
+          60,
+          11,
+          17,
+          41
+        ],
+        [
+          79,
+          15,
+          15,
+          41
+        ],
+        [
+          14,
+          52,
+          19,
+          42
+        ],
+        [
+          35,
+          55,
+          16,
+          42
+        ],
+        [
+          59,
+          58,
+          9,
+          44
+        ],
+        [
+          84,
+          63,
+          9,
+          44
+        ],
+        [
+          100,
+          67,
+          15,
+          44
+        ]
+      ],
+      "rectified": true,
+      "rectification_status": "estimated_corners",
+      "elapsed_ms": 12.375600053928792,
+      "detection_ms": 32.63420006260276
+    }
+  ],
+  "model_sha256": "f01add8e86465a3669a2ff6c5ab412d941b2bd0e780bd9b3d7a38f5b2c993a24",
+  "pipeline_ms_single_pass": 45.020900084637105
+}

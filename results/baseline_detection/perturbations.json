@@ -1,0 +1,25 @@
+{
+  "note": "Derived from the same development image; not independent real-world samples",
+  "cases": [
+    {
+      "case": "half_size",
+      "count": 1,
+      "best_iou": 0.5835101545923007
+    },
+    {
+      "case": "larger",
+      "count": 1,
+      "best_iou": 0.942728880424432
+    },
+    {
+      "case": "darker",
+      "count": 1,
+      "best_iou": 0.9319213313161876
+    },
+    {
+      "case": "brighter",
+      "count": 1,
+      "best_iou": 0.9482758620689655
+    }
+  ]
+}

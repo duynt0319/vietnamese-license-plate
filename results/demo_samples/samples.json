@@ -1,0 +1,54 @@
+[
+  {
+    "file": "01_bien_mot_dong.jpg",
+    "purpose": "Proposed; biển một dòng, mẫu minh họa đã chọn",
+    "source_image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+    "source_sha256": "0bcb4701b374a47b122aacdd97471981c6b7148dd2f18b4a9e2ad3c6164e0bcd",
+    "split": "validation",
+    "reference_text": "30M4253",
+    "baseline_prediction": "3004253T",
+    "baseline_exact": false,
+    "proposed_prediction": "30M4253",
+    "proposed_exact": true,
+    "selection_note": "Curated illustration; not a random evaluation set. Original source bytes unchanged."
+  },
+  {
+    "file": "02_bien_hai_dong.jpg",
+    "purpose": "Proposed; biển hai dòng, mẫu minh họa đã chọn",
+    "source_image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+    "source_sha256": "29deba10343b7aa75daf8b4d14f0d9bdab85b9e2c3983d176736d065ded37a75",
+    "split": "validation",
+    "reference_text": "72X18179",
+    "baseline_prediction": "718179",
+    "baseline_exact": false,
+    "proposed_prediction": "72X18179",
+    "proposed_exact": true,
+    "selection_note": "Curated illustration; not a random evaluation set. Original source bytes unchanged."
+  },
+  {
+    "file": "03_baseline_doc_dung.jpg",
+    "purpose": "Baseline; biển xanh hai dòng, mẫu minh họa đã chọn",
+    "source_image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+    "source_sha256": "d518e0bc0bdc4e7a2ba1d0bb086ecb24be5e142cbb8fe4e3673d123e460be283",
+    "split": "validation",
+    "reference_text": "60A00986",
+    "baseline_prediction": "60A00986",
+    "baseline_exact": true,
+    "proposed_prediction": null,
+    "proposed_exact": null,
+    "selection_note": "Curated illustration; not a random evaluation set. Original source bytes unchanged."
+  },
+  {
+    "file": "04_anh_mo_doc_sai.jpg",
+    "purpose": "Proposed; ảnh mờ, giữ kết quả sai để phân tích",
+    "source_image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+    "source_sha256": "4b0e697c8bf57c8b4d54a1d60a419f2f83e37ea915f3744fcec071e445c477c7",
+    "split": "validation",
+    "reference_text": "59X159644",
+    "baseline_prediction": "6",
+    "baseline_exact": false,
+    "proposed_prediction": "W",
+    "proposed_exact": false,
+    "selection_note": "Curated illustration; not a random evaluation set. Original source bytes unchanged."
+  }
+]

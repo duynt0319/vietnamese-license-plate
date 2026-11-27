@@ -1,0 +1,6 @@
+﻿image,plate_index,threshold_numpy,threshold_opencv,threshold_difference,different_pixels,numpy_median_ms,numpy_iqr_ms,opencv_median_ms,opencv_iqr_ms
+C:\Work-Space\FSB\Image and Video Processing\data\raw\wirqhuy-ocr\lp_ocr_dataset_vi\imgs\train\car_366.jpg,0,107,107,0.0,0,0.04004995571449399,0.008900038665160537,0.005400041118264198,0.0007999769877642393
+C:\Work-Space\FSB\Image and Video Processing\data\raw\wirqhuy-ocr\lp_ocr_dataset_vi\imgs\val\mb_376.jpg,0,123,123,0.0,0,0.03270001616328955,0.0008250062819570303,0.004200031980872154,0.00014994293451309204
+C:\Work-Space\FSB\Image and Video Processing\data\raw\wirqhuy-ocr\lp_ocr_dataset_vi\imgs\train\type1_675.jpg,0,78,78,0.0,0,0.023999949917197227,0.000674976035952568,0.007500057108700275,0.0001000880729407072
+C:\Work-Space\FSB\Image and Video Processing\data\raw\wirqhuy-ocr\lp_ocr_dataset_vi\imgs\train\type2_514.jpg,0,152,152,0.0,0,0.02550007775425911,0.0004749163053929806,0.0078000593930482864,0.0027749338187277317
+C:\Work-Space\FSB\Image and Video Processing\data\raw\wirqhuy-ocr\lp_ocr_dataset_vi\imgs\train\type3_394.jpg,0,124,124,0.0,0,0.03090000245720148,0.0073248520493507385,0.003100023604929447,1.1641532182693481e-07

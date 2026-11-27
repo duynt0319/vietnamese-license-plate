@@ -1,0 +1,419 @@
+{
+  "source": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi",
+  "source_name": "wirqhuy-ocr",
+  "source_url": "https://www.kaggle.com/datasets/wirqhuy/vietnamese-license-plate-ocr",
+  "license": "Local cached Kaggle metadata declares MIT; archive contains no license text; upstream image provenance not verified",
+  "input_kind": "plate_crop",
+  "character_boxes_available": false,
+  "source_label_sha256": {
+    "train": "ff0ba0858bb823ea91ed1522febbac7d7113c0d02cebc57a61baf20c064a1470",
+    "val": "174f4562bb985ff2acc337128465a4284066066e62d36d25b08eb650d664d946"
+  },
+  "source_records_read": 6643,
+  "original_split_plate_overlap": 166,
+  "images_retained": 6548,
+  "plate_groups": 6065,
+  "rejected": [
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_338.jpg",
+      "reason": "Identical bytes have conflicting plate text"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_352.jpg",
+      "reason": "Identical bytes have conflicting plate text"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_553.jpg",
+      "reason": "Identical bytes have conflicting plate text"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_522.jpg",
+      "reason": "Identical bytes have conflicting plate text"
+    }
+  ],
+  "exact_duplicates_removed": [
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_143.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_200.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_951.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_946.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_337.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_124.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_133.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_128.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_830.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_825.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_834.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_829.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_930.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_925.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_794.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_789.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_421.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_530.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_056.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_061.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_131.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_126.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_389.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_554.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_793.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_788.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_932.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_927.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_865.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_870.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_509.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_262.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_245.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_121.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_132.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_127.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_761.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_756.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_693.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_688.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_443.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_155.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_178.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_503.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_954.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_949.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_543.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_292.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_057.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_062.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_926.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_931.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_253.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_345.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_520.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_515.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_302.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_297.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_301.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_296.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_873.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_868.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_397.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_205.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_899.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_904.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_896.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_901.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_26.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_87.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_166.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_106.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_204.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_119.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_295.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_460.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_687.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_692.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_929.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_934.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_134.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_129.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_689.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_694.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_709.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_714.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_295.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_300.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_147.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_82.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_792.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_787.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_832.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_827.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_180.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_514.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_690.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_685.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_581.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_203.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_713.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_708.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_763.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_758.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_760.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_755.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_791.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_786.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_472.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_16.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_157.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_532.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_826.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_831.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_342.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_2.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_258.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_448.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_945.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_950.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_304.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_299.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_903.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_898.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_130.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_125.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_104.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_486.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_303.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_298.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_110.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_158.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_866.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_871.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_764.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_759.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_518.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_523.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_953.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_948.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_473.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_332.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_691.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_686.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_785.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_790.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_706.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_711.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_064.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_059.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_190.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_462.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_599.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_181.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_522.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_517.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_712.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_707.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_897.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_902.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_710.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_705.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_260.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_405.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_833.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_828.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_058.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_063.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_055.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_060.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_516.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_521.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_32.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_288.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_947.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_952.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_867.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_872.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_519.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_524.jpg"
+    },
+    {
+      "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_17.jpg",
+      "kept": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_305.jpg"
+    }
+  ],
+  "seed": 42,
+  "splits": {
+    "train": {
+      "images": 4585,
+      "plate_groups": 4245
+    },
+    "validation": {
+      "images": 983,
+      "plate_groups": 910
+    },
+    "test": {
+      "images": 980,
+      "plate_groups": 910
+    }
+  },
+  "group_overlap": 0,
+  "exact_image_overlap": 0,
+  "near_duplicates_checked": false,
+  "note": "Full-image boxes identify supplied crops only; never use them as detection ground truth."
+}

@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-11-27T19:46:39.189982+00:00",
+  "source_manifest_sha256": "2c5281e1e28a66342cf0a9822c1585f25cc86633abbff90d77308fd690b006f9",
+  "algorithm_source_sha256": "05dc763ba1f8cac4ad7fb4b344f5901ddbba48ced4b315f84123d7a20348a95d",
+  "repeats": 50,
+  "warmup": 5,
+  "plates": 5,
+  "environment": {
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "versions": {
+      "scikit-learn": "1.9.1",
+      "onnxruntime": "1.32.0",
+      "rapidocr": "3.10.0"
+    },
+    "opencv_threads": 1
+  },
+  "matching_thresholds": 5,
+  "matching_masks": 5,
+  "timing": "Identical uint8 Y-channel crop; threshold AND binary mask; I/O/UI excluded; OpenCV threads recorded",
+  "rule": "First maximizing threshold, bright foreground gray > threshold; record differences rather than forcing agreement",
+  "records": [
+    {
+      "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\car_366.jpg",
+      "plate_index": 0,
+      "threshold_numpy": 107,
+      "threshold_opencv": 107,
+      "threshold_difference": 0.0,
+      "different_pixels": 0,
+      "numpy_median_ms": 0.04004995571449399,
+      "numpy_iqr_ms": 0.008900038665160537,
+      "opencv_median_ms": 0.005400041118264198,
+      "opencv_iqr_ms": 0.0007999769877642393
+    },
+    {
+      "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\val\\mb_376.jpg",
+      "plate_index": 0,
+      "threshold_numpy": 123,
+      "threshold_opencv": 123,
+      "threshold_difference": 0.0,
+      "different_pixels": 0,
+      "numpy_median_ms": 0.03270001616328955,
+      "numpy_iqr_ms": 0.0008250062819570303,
+      "opencv_median_ms": 0.004200031980872154,
+      "opencv_iqr_ms": 0.00014994293451309204
+    },
+    {
+      "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type1_675.jpg",
+      "plate_index": 0,
+      "threshold_numpy": 78,
+      "threshold_opencv": 78,
+      "threshold_difference": 0.0,
+      "different_pixels": 0,
+      "numpy_median_ms": 0.023999949917197227,
+      "numpy_iqr_ms": 0.000674976035952568,
+      "opencv_median_ms": 0.007500057108700275,
+      "opencv_iqr_ms": 0.0001000880729407072
+    },
+    {
+      "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type2_514.jpg",
+      "plate_index": 0,
+      "threshold_numpy": 152,
+      "threshold_opencv": 152,
+      "threshold_difference": 0.0,
+      "different_pixels": 0,
+      "numpy_median_ms": 0.02550007775425911,
+      "numpy_iqr_ms": 0.0004749163053929806,
+      "opencv_median_ms": 0.0078000593930482864,
+      "opencv_iqr_ms": 0.0027749338187277317
+    },
+    {
+      "image": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type3_394.jpg",
+      "plate_index": 0,
+      "threshold_numpy": 124,
+      "threshold_opencv": 124,
+      "threshold_difference": 0.0,
+      "different_pixels": 0,
+      "numpy_median_ms": 0.03090000245720148,
+      "numpy_iqr_ms": 0.0073248520493507385,
+      "opencv_median_ms": 0.003100023604929447,
+      "opencv_iqr_ms": 1.1641532182693481e-07
+    }
+  ]
+}

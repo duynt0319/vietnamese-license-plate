@@ -1,0 +1,10 @@
+{
+  "max_width": 1280,
+  "gaussian_kernel": 3,
+  "clahe_clip": 2.0,
+  "clahe_grid": 8,
+  "adaptive_block": 31,
+  "adaptive_constant": 9.0,
+  "plate_height": 120,
+  "nms_iou": 0.35
+}

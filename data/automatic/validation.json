@@ -1,0 +1,4802 @@
+[
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_366.jpg",
+    "group_id": "ocr:30M4253",
+    "source_text": "30M4253",
+    "original_label": "30M 4253",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "0bcb4701b374a47b122aacdd97471981c6b7148dd2f18b4a9e2ad3c6164e0bcd",
+    "width": 105,
+    "height": 61,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          105,
+          61
+        ],
+        "text": "30M4253"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_376.jpg",
+    "group_id": "ocr:72X18179",
+    "source_text": "72X18179",
+    "original_label": "72X1 8179",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "29deba10343b7aa75daf8b4d14f0d9bdab85b9e2c3983d176736d065ded37a75",
+    "width": 74,
+    "height": 58,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          58
+        ],
+        "text": "72X18179"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_675.jpg",
+    "group_id": "ocr:51H08999",
+    "source_text": "51H08999",
+    "original_label": "51H 08999",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "731b1ff0c716353a46ddabee432c55982ddfbb3b6d19c31ba81c131797da5fb9",
+    "width": 43,
+    "height": 33,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          43,
+          33
+        ],
+        "text": "51H08999"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_514.jpg",
+    "group_id": "ocr:59X159644",
+    "source_text": "59X159644",
+    "original_label": "59X1 59644",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "4b0e697c8bf57c8b4d54a1d60a419f2f83e37ea915f3744fcec071e445c477c7",
+    "width": 36,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          36,
+          36
+        ],
+        "text": "59X159644"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_394.jpg",
+    "group_id": "ocr:72LD00470",
+    "source_text": "72LD00470",
+    "original_label": "72LD 00470",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "0bf118a2d0e21f5ac31e8dac7fd9edd1b50811643dbcd7e5351c00a1b4d32209",
+    "width": 75,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          75,
+          28
+        ],
+        "text": "72LD00470"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_694.jpg",
+    "group_id": "ocr:60A00986",
+    "source_text": "60A00986",
+    "original_label": "60A 00986",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "d518e0bc0bdc4e7a2ba1d0bb086ecb24be5e142cbb8fe4e3673d123e460be283",
+    "width": 65,
+    "height": 37,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          65,
+          37
+        ],
+        "text": "60A00986"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_269.jpg",
+    "group_id": "ocr:AD5497",
+    "source_text": "AD5497",
+    "original_label": "AD 5497",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "d32bbe091d5b755acfd941a4193df3891ec575c747354f88fb680186da149044",
+    "width": 40,
+    "height": 40,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "text": "AD5497"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_025.jpg",
+    "group_id": "ocr:60B100196",
+    "source_text": "60B100196",
+    "original_label": "60B1 00196",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "3148096ce08fcb10fd6ec9df01e280f62e3c7259a9b05caf46b9a1f9e985aa19",
+    "width": 53,
+    "height": 50,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          53,
+          50
+        ],
+        "text": "60B100196"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_456.jpg",
+    "group_id": "ocr:29H24722",
+    "source_text": "29H24722",
+    "original_label": "29H 24722",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "ac9c3f3a9cc5b8663accdf65447a94ad80603364d5be808b5dad42a7b4b6a709",
+    "width": 31,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          24
+        ],
+        "text": "29H24722"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_576.jpg",
+    "group_id": "ocr:30E57662",
+    "source_text": "30E57662",
+    "original_label": "30E 57662",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "aa5f07e772f6830bf39249587a04670ea3db0e5d5086f2cca08e328920ede82c",
+    "width": 51,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          51,
+          51
+        ],
+        "text": "30E57662"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_457.jpg",
+    "group_id": "ocr:59TA00329",
+    "source_text": "59TA00329",
+    "original_label": "59TA 00329",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "747c74a4438c3e43d91e2a16987ffbd5cd431bb8dc690910bf44ac862cf148bb",
+    "width": 87,
+    "height": 78,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          87,
+          78
+        ],
+        "text": "59TA00329"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_399.jpg",
+    "group_id": "ocr:88C29537",
+    "source_text": "88C29537",
+    "original_label": "88C 29537",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "d35af40e79ba7a79ec972a40ac49e5c37fe43878039816bb98e404b2804f6e5b",
+    "width": 29,
+    "height": 12,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          29,
+          12
+        ],
+        "text": "88C29537"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_768.jpg",
+    "group_id": "ocr:88F153625",
+    "source_text": "88F153625",
+    "original_label": "88F1 53625",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "a0d8c75973337f2830f18edea30ff8ce9184e9c63376fcd03814b59ac1765701",
+    "width": 36,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          36,
+          27
+        ],
+        "text": "88F153625"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_340.jpg",
+    "group_id": "ocr:15HC00279",
+    "source_text": "15HC00279",
+    "original_label": "15HC 00279",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "f937db3135262356490621c9a5f75a215d7173b7b7fb533fbea9d5cced6c47b8",
+    "width": 33,
+    "height": 29,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          33,
+          29
+        ],
+        "text": "15HC00279"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_160.jpg",
+    "group_id": "ocr:60A01002",
+    "source_text": "60A01002",
+    "original_label": "60A 01002",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "2865e6c71396cd60dbe9a0d51abccf191349f4e7ecb2ebceae620088c2ba1b6d",
+    "width": 47,
+    "height": 14,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          14
+        ],
+        "text": "60A01002"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_162.jpg",
+    "group_id": "ocr:TK8558",
+    "source_text": "TK8558",
+    "original_label": "TK 8558",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "88a27b0f2fad1ec7366c1fa467b9bf22436b4408787dc1dc3ba0f8c978f68bf0",
+    "width": 41,
+    "height": 16,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          41,
+          16
+        ],
+        "text": "TK8558"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_076.jpg",
+    "group_id": "ocr:79A100025",
+    "source_text": "79A100025",
+    "original_label": "79A1 00025",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "b1cdb9fcabca862513d39d910ceac400f67d25023790cad1aaee2db8880c76ac",
+    "width": 30,
+    "height": 21,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          30,
+          21
+        ],
+        "text": "79A100025"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_474.jpg",
+    "group_id": "ocr:50E11640",
+    "source_text": "50E11640",
+    "original_label": "50E 11640",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "5752665926be58e4879eb965fc7ec3d6c0548d81d9747cb4d47a1b96e73d5dca",
+    "width": 31,
+    "height": 31,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          31
+        ],
+        "text": "50E11640"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_89.jpg",
+    "group_id": "ocr:30G48917",
+    "source_text": "30G48917",
+    "original_label": "30G 48917",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "d394382a7583a9944db5eda344d0a3df5c92c813a266e8a69d7ef78b7c5f776c",
+    "width": 186,
+    "height": 89,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          186,
+          89
+        ],
+        "text": "30G48917"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_217.jpg",
+    "group_id": "ocr:59P185700",
+    "source_text": "59P185700",
+    "original_label": "59P1 85700",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "65ed109c246092dc8b911735123e2ff17f77f55376c8a8bbaba1d929225bc88e",
+    "width": 60,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          60,
+          51
+        ],
+        "text": "59P185700"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_989.jpg",
+    "group_id": "ocr:30H58307",
+    "source_text": "30H58307",
+    "original_label": "30H 58307",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "f6be088b52c82587627fd91c9434f2fab3585a027540c3f91b7f38f61616e967",
+    "width": 49,
+    "height": 23,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          49,
+          23
+        ],
+        "text": "30H58307"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_373.jpg",
+    "group_id": "ocr:51U86716",
+    "source_text": "51U86716",
+    "original_label": "51U8 6716",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "3974c8d3b3446deee588eee768a62d323f422bf85964b33ed3ba12a104dc2433",
+    "width": 47,
+    "height": 45,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          45
+        ],
+        "text": "51U86716"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_474.jpg",
+    "group_id": "ocr:34MĐ162851",
+    "source_text": "34MĐ162851",
+    "original_label": "34MĐ1 62851",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "c1a72d3514f3d5363a1062326ea948a8ba7db551145907ed5d5f86e8c1921bcc",
+    "width": 59,
+    "height": 46,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          59,
+          46
+        ],
+        "text": "34MĐ162851"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_875.jpg",
+    "group_id": "ocr:29A03137",
+    "source_text": "29A03137",
+    "original_label": "29A 03137",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "57381579f4fbb26c13656f4eb41d5b705cdb803d8cc010fab2372c2cbd894358",
+    "width": 34,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          34,
+          24
+        ],
+        "text": "29A03137"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type5_177.jpg",
+    "group_id": "ocr:KD7739",
+    "source_text": "KD7739",
+    "original_label": "KD 7739",
+    "original_split": "val",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "8ca2f134b60d91be0584de26e038872e71a01ad5a84ac3d0e7ec16676c5afcdd",
+    "width": 26,
+    "height": 11,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          26,
+          11
+        ],
+        "text": "KD7739"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_027.jpg",
+    "group_id": "ocr:80B101280",
+    "source_text": "80B101280",
+    "original_label": "80B1 01280",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "ea3caddfed416896eab6857497b7b9ab7a0bc6521e16f594d311c49243510d8c",
+    "width": 62,
+    "height": 54,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          62,
+          54
+        ],
+        "text": "80B101280"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_890.jpg",
+    "group_id": "ocr:51F97811",
+    "source_text": "51F97811",
+    "original_label": "51F 97811",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "c041baa8effcd033129d7c1ce83a475119a2722c8e0cc1eb2951e0a483ec6d37",
+    "width": 65,
+    "height": 40,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          65,
+          40
+        ],
+        "text": "51F97811"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_107.jpg",
+    "group_id": "ocr:26A08211",
+    "source_text": "26A08211",
+    "original_label": "26A 08211",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "e8b331bd75a616f0ba17d567a563a58b55e3f32729fccfe8240f18825975251c",
+    "width": 272,
+    "height": 70,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          272,
+          70
+        ],
+        "text": "26A08211"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_527.jpg",
+    "group_id": "ocr:54S25505",
+    "source_text": "54S25505",
+    "original_label": "54S2 5505",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "4814e62b0059398768c9921c97ab9167fdafdb0750027a80f7b08fd6dfd74a8f",
+    "width": 75,
+    "height": 59,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          75,
+          59
+        ],
+        "text": "54S25505"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_018.jpg",
+    "group_id": "ocr:93C06667",
+    "source_text": "93C06667",
+    "original_label": "93C 06667",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "e47e649b1e4cccc67dbaf5be098a8898dfa46c46106587f2320e9aff13053b8c",
+    "width": 74,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          26
+        ],
+        "text": "93C06667"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_971.jpg",
+    "group_id": "ocr:53X31435",
+    "source_text": "53X31435",
+    "original_label": "53X3 1435",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "28efefadc98dbccee325f9f3046c786d64d04f46b9a75c7a760ae677226145ac",
+    "width": 55,
+    "height": 49,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          55,
+          49
+        ],
+        "text": "53X31435"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_686.jpg",
+    "group_id": "ocr:60TĐ00005",
+    "source_text": "60TĐ00005",
+    "original_label": "60TĐ 00005",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "234c9a485fd415df77a618102c77b818f372c22a8c1e9897924d3b405ddb3333",
+    "width": 92,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          92,
+          28
+        ],
+        "text": "60TĐ00005"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_244.jpg",
+    "group_id": "ocr:50M00155",
+    "source_text": "50M00155",
+    "original_label": "50M 00155",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "81cbf0f0fe8fcd2a5a3dd3d4853a8e36f94422a2a33f70c6f364c44e50529868",
+    "width": 51,
+    "height": 46,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          51,
+          46
+        ],
+        "text": "50M00155"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_005.jpg",
+    "group_id": "ocr:KP5310",
+    "source_text": "KP5310",
+    "original_label": "KP 5310",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "8ba961ff2ed96550463f6caf6982430c037c35e952cdb50fe61d75dce06bfa05",
+    "width": 33,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          33,
+          25
+        ],
+        "text": "KP5310"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type6_061.jpg",
+    "group_id": "ocr:68B102113",
+    "source_text": "68B102113",
+    "original_label": "68B1 02113",
+    "original_split": "val",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "2842d6d174eac2b594500b48e8124b0ad46435d4f69d449ff4696194ed955034",
+    "width": 29,
+    "height": 33,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          29,
+          33
+        ],
+        "text": "68B102113"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_465.jpg",
+    "group_id": "ocr:30A29824",
+    "source_text": "30A29824",
+    "original_label": "30A 29824",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "0c8639f536cfa299e1b57d208817bedc6061e5e7083cd04906171ff403bc4fd4",
+    "width": 33,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          33,
+          25
+        ],
+        "text": "30A29824"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_58.jpg",
+    "group_id": "ocr:29V1910",
+    "source_text": "29V1910",
+    "original_label": "29V 1910",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "c5fd01305c0cb640026fb0b17f97ece6638e9a6adf3e4c09b9f21e245b38997d",
+    "width": 199,
+    "height": 155,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          199,
+          155
+        ],
+        "text": "29V1910"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_296.jpg",
+    "group_id": "ocr:59A303615",
+    "source_text": "59A303615",
+    "original_label": "59A3 03615",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "f1f7b8d972c6f9cbf7944de518a5d6841a997282f8b0a64c172209dd0288a048",
+    "width": 87,
+    "height": 77,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          87,
+          77
+        ],
+        "text": "59A303615"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_000.jpg",
+    "group_id": "ocr:51L33660",
+    "source_text": "51L33660",
+    "original_label": "51L 33660",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "a0b2594ee12ee57c80fb39cbdd86be4c78c0c5a5772ce5bc32612db20ef46090",
+    "width": 58,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          58,
+          25
+        ],
+        "text": "51L33660"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_485.jpg",
+    "group_id": "ocr:59M210721",
+    "source_text": "59M210721",
+    "original_label": "59M2 10721",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "9dd36099c32de842e0d61de11a105fd105f3cbc0f13b8ea4de63c1ea77dadf2f",
+    "width": 43,
+    "height": 44,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          43,
+          44
+        ],
+        "text": "59M210721"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_607.jpg",
+    "group_id": "ocr:68HC00030",
+    "source_text": "68HC00030",
+    "original_label": "68HC 00030",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "a3dbcc20fb00b3d6cf234d45a495d18cc478b7bb6ff5c6a72d35ef398ad5c355",
+    "width": 72,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          72,
+          26
+        ],
+        "text": "68HC00030"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_131.jpg",
+    "group_id": "ocr:50CD00008",
+    "source_text": "50CD00008",
+    "original_label": "50CD 00008",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "b6c40fce081d349b3f91efdd199124a099a296a280a0d2f12ca0e17dbea4b923",
+    "width": 51,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          51,
+          19
+        ],
+        "text": "50CD00008"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_447.jpg",
+    "group_id": "ocr:HB2285",
+    "source_text": "HB2285",
+    "original_label": "HB 2285",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "95623949704011c867536a1b113a85c12c7beddf3dbcba55317e8fe15161628a",
+    "width": 26,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          26,
+          20
+        ],
+        "text": "HB2285"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_074.jpg",
+    "group_id": "ocr:49B10490",
+    "source_text": "49B10490",
+    "original_label": "49B1 0490",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "90f5ccc1589b19c150ee47766743d48f8d50bcf2d84664ec2488c6c09ed478fd",
+    "width": 57,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          57,
+          51
+        ],
+        "text": "49B10490"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_220.jpg",
+    "group_id": "ocr:51K35972",
+    "source_text": "51K35972",
+    "original_label": "51K 35972",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "b444bd5ef222e10699b0f38348c25b0242a418b3e276f3c611dab826768e50bc",
+    "width": 30,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          30,
+          20
+        ],
+        "text": "51K35972"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_134.jpg",
+    "group_id": "ocr:29H15079",
+    "source_text": "29H15079",
+    "original_label": "29H 15079",
+    "original_split": "val",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "7ba4998c8f6053db2f94f2e97040b49aa09383aa87cda7781cabdcdaf9f94a52",
+    "width": 102,
+    "height": 92,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          102,
+          92
+        ],
+        "text": "29H15079"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_445.jpg",
+    "group_id": "ocr:54N95449",
+    "source_text": "54N95449",
+    "original_label": "54N9 5449",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "e92c377f15efbbe8ba1e3ed568c49bc732dd60bbc45aa074d4508bf89e8a4ecc",
+    "width": 83,
+    "height": 72,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          83,
+          72
+        ],
+        "text": "54N95449"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_711.jpg",
+    "group_id": "ocr:30F59425",
+    "source_text": "30F59425",
+    "original_label": "30F 59425",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "9d270423f4432a4cf8a75d5b25644b2c624488fb39752c39efb1af28bf2c6fc2",
+    "width": 60,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          60,
+          19
+        ],
+        "text": "30F59425"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type2_535.jpg",
+    "group_id": "ocr:60B801618",
+    "source_text": "60B801618",
+    "original_label": "60B8 01618",
+    "original_split": "val",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "cb57b99d37ac2c8c2dac4a052382d1fda2ca67a7313b5b733f976a756fba99ab",
+    "width": 48,
+    "height": 41,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          48,
+          41
+        ],
+        "text": "60B801618"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_242.jpg",
+    "group_id": "ocr:43HC00048",
+    "source_text": "43HC00048",
+    "original_label": "43HC 00048",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "922b2ef7e9569e737fc43673508a9f816257a168983ba82bdc0b9cb7acea0f31",
+    "width": 195,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          195,
+          51
+        ],
+        "text": "43HC00048"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_317.jpg",
+    "group_id": "ocr:51A1854",
+    "source_text": "51A1854",
+    "original_label": "51A 1854",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "564e575323bcfd9e60dcb0c7f662a757ba1d4d9bbb744abb30c75a10cc627712",
+    "width": 47,
+    "height": 41,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          41
+        ],
+        "text": "51A1854"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_306.jpg",
+    "group_id": "ocr:AT1638",
+    "source_text": "AT1638",
+    "original_label": "AT 1638",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "57fd86ab75631db7a2851a88ff498636f4693eea55c22f7a6cd140cf074383ae",
+    "width": 14,
+    "height": 10,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          14,
+          10
+        ],
+        "text": "AT1638"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_048.jpg",
+    "group_id": "ocr:80B101347",
+    "source_text": "80B101347",
+    "original_label": "80B1 01347",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "810abb534ae8dd6c843cafd8c1a204eb17265a79be402d14ad3c0c698910623b",
+    "width": 47,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          36
+        ],
+        "text": "80B101347"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_156.jpg",
+    "group_id": "ocr:60B04519",
+    "source_text": "60B04519",
+    "original_label": "60B 04519",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "adbb587d96b158253b4e67e54e4ced733d88822bde4ce936e03257aae0072de3",
+    "width": 28,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          28,
+          19
+        ],
+        "text": "60B04519"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_350.jpg",
+    "group_id": "ocr:30F77159",
+    "source_text": "30F77159",
+    "original_label": "30F 77159",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "a29c01d2a5fe0223723f3d86c4731acbca379d77eb44e13a3b784b8fecc5307e",
+    "width": 126,
+    "height": 38,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          126,
+          38
+        ],
+        "text": "30F77159"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_363.jpg",
+    "group_id": "ocr:59F103055",
+    "source_text": "59F103055",
+    "original_label": "59F1 03055",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "e615cf6d944a25c6b295510ab502449c326c9a8c8d1c9f6063a9284651673c59",
+    "width": 86,
+    "height": 73,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          86,
+          73
+        ],
+        "text": "59F103055"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_020.jpg",
+    "group_id": "ocr:51C32368",
+    "source_text": "51C32368",
+    "original_label": "51C 32368",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "0ff677df6438fb8ce725fb4b8497652d9dbc54058428785e224b38482c17ed01",
+    "width": 63,
+    "height": 45,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          63,
+          45
+        ],
+        "text": "51C32368"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_609.jpg",
+    "group_id": "ocr:60B286798",
+    "source_text": "60B286798",
+    "original_label": "60B2 86798",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "00b494c92d1fa57a979b515e5fc7aa740245371109ab44ad36ee66b601bf8b74",
+    "width": 51,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          51,
+          36
+        ],
+        "text": "60B286798"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_290.jpg",
+    "group_id": "ocr:29CD00278",
+    "source_text": "29CD00278",
+    "original_label": "29CD 00278",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "76f874a583a1c87a2c139a6bad12ebca24b6a9c7644b5a8fdffbcbe97758eed5",
+    "width": 80,
+    "height": 44,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          80,
+          44
+        ],
+        "text": "29CD00278"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_490.jpg",
+    "group_id": "ocr:80A05581",
+    "source_text": "80A05581",
+    "original_label": "80A 05581",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "f2ccec1b49369c4c98e838375d280dfd29c74a635447cebd79a75cbcbfb7919d",
+    "width": 28,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          28,
+          19
+        ],
+        "text": "80A05581"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_342.jpg",
+    "group_id": "ocr:KP4669",
+    "source_text": "KP4669",
+    "original_label": "KP 4669",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "c1b24d5c327f185a517f746b559e529549f42a79f678268feec7eb8494263e84",
+    "width": 37,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          37,
+          36
+        ],
+        "text": "KP4669"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_022.jpg",
+    "group_id": "ocr:60B107038",
+    "source_text": "60B107038",
+    "original_label": "60B1 07038",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "dc2996305a93a327a6545f2d27b8675123abd7dabcb2082f8146966a2831e3ce",
+    "width": 53,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          53,
+          51
+        ],
+        "text": "60B107038"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_543.jpg",
+    "group_id": "ocr:30G30098",
+    "source_text": "30G30098",
+    "original_label": "30G 30098",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "db4b232bac4d2212b7d80a5f1f45043c43208212c344813aca08ee9e02739b51",
+    "width": 36,
+    "height": 23,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          36,
+          23
+        ],
+        "text": "30G30098"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_488.jpg",
+    "group_id": "ocr:30A70190",
+    "source_text": "30A70190",
+    "original_label": "30A 70190",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "1705c6a75eb7d52e58d9e47409f0e5ee376ffbdc5d66771f088023e08c6efb5e",
+    "width": 97,
+    "height": 77,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          97,
+          77
+        ],
+        "text": "30A70190"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_581.jpg",
+    "group_id": "ocr:54T17232",
+    "source_text": "54T17232",
+    "original_label": "54T1 7232",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "7d8fc5c967ff4a1752eff8f7ce29677c8a04330330ef38aea33a68b45312693a",
+    "width": 82,
+    "height": 71,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          82,
+          71
+        ],
+        "text": "54T17232"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_728.jpg",
+    "group_id": "ocr:51F21654",
+    "source_text": "51F21654",
+    "original_label": "51F 21654",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "37502d00126a1772faf42f9cb5480e12991523e023b89a75bf6cd8ed64dc7944",
+    "width": 62,
+    "height": 22,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          62,
+          22
+        ],
+        "text": "51F21654"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_192.jpg",
+    "group_id": "ocr:60AA48444",
+    "source_text": "60AA48444",
+    "original_label": "60AA 48444",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "da07f3aa51b85e8c0d87e478ec24b5724958eab8c46f36981a5bafddfbed3611",
+    "width": 39,
+    "height": 42,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          39,
+          42
+        ],
+        "text": "60AA48444"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_634.jpg",
+    "group_id": "ocr:68HC00045",
+    "source_text": "68HC00045",
+    "original_label": "68HC 00045",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "44e16b1cb2dfbc7dc9031262fb9cb6265f0a895baed58b6a06f15b888689715c",
+    "width": 54,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          54,
+          19
+        ],
+        "text": "68HC00045"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_420.jpg",
+    "group_id": "ocr:50A02076",
+    "source_text": "50A02076",
+    "original_label": "50A 02076",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "1276323926ec8f90594b947ba721cc6e4e1282e7e6e5deef5cc1c884dfdfb062",
+    "width": 22,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          22,
+          24
+        ],
+        "text": "50A02076"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_153.jpg",
+    "group_id": "ocr:KP4152",
+    "source_text": "KP4152",
+    "original_label": "KP 4152",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "6f5deeac98d652e60c0435957fe8e264ca87732b0f1b868f2e45c7a65e2e2ac7",
+    "width": 21,
+    "height": 14,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          21,
+          14
+        ],
+        "text": "KP4152"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_024.jpg",
+    "group_id": "ocr:41B100770",
+    "source_text": "41B100770",
+    "original_label": "41B1 00770",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "14f48ba4f46c71bdf925805a8f32ff545ef6c826b72b73cc0d0a741da4646de1",
+    "width": 22,
+    "height": 16,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          22,
+          16
+        ],
+        "text": "41B100770"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_023.jpg",
+    "group_id": "ocr:90H02888",
+    "source_text": "90H02888",
+    "original_label": "90H 02888",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "181afe7a41ee577585c3ec6327ef8967714564bcd4b6026faca02ee785b43147",
+    "width": 28,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          28,
+          19
+        ],
+        "text": "90H02888"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_382.jpg",
+    "group_id": "ocr:89A21762",
+    "source_text": "89A21762",
+    "original_label": "89A 21762",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "b1204e5045be766a51cc480bac26734f3b0ec5f4796868af1a19c204fc23af30",
+    "width": 296,
+    "height": 252,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          296,
+          252
+        ],
+        "text": "89A21762"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_274.jpg",
+    "group_id": "ocr:59F116711",
+    "source_text": "59F116711",
+    "original_label": "59F1 16711",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "c1c8758fb8dcc7bc1ffa0ebd8f1abcbdf802834a035bb7cd7d3e9148d9dce031",
+    "width": 69,
+    "height": 59,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          69,
+          59
+        ],
+        "text": "59F116711"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_352.jpg",
+    "group_id": "ocr:60A55599",
+    "source_text": "60A55599",
+    "original_label": "60A 55599",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "ffb3446ea8457d25ea82041b83c364a4dc942b66874c36a6c8d271a49863b344",
+    "width": 80,
+    "height": 29,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          80,
+          29
+        ],
+        "text": "60A55599"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_245.jpg",
+    "group_id": "ocr:59A328412",
+    "source_text": "59A328412",
+    "original_label": "59A3 28412",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "b19cd22c049e7aeac91f3c55215691b19abec8ed6d09a5ed2b129c54f3a0433e",
+    "width": 33,
+    "height": 22,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          33,
+          22
+        ],
+        "text": "59A328412"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_174.jpg",
+    "group_id": "ocr:73HC00051",
+    "source_text": "73HC00051",
+    "original_label": "73HC 00051",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "3c236235520c7d5c3722a456a8661e404ac168829d06df326918fca6963c1315",
+    "width": 38,
+    "height": 10,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          38,
+          10
+        ],
+        "text": "73HC00051"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_764.jpg",
+    "group_id": "ocr:51A1660",
+    "source_text": "51A1660",
+    "original_label": "51A 1660",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "7852b74c7fea9cd81b6e2232e2aab698a743f4bcc629a271460901aa8d86c919",
+    "width": 91,
+    "height": 34,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          91,
+          34
+        ],
+        "text": "51A1660"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_008.jpg",
+    "group_id": "ocr:KP5159",
+    "source_text": "KP5159",
+    "original_label": "KP 5159",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "b228268f31b5c560a7b12e27b9ce9b04589ae91a045f4d73554067e08413a844",
+    "width": 30,
+    "height": 23,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          30,
+          23
+        ],
+        "text": "KP5159"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_058.jpg",
+    "group_id": "ocr:68F200046",
+    "source_text": "68F200046",
+    "original_label": "68F2 00046",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "84518389ad4cf727dedb1e58a61619b15b964137e84b80f623c6a6b08c5353a4",
+    "width": 65,
+    "height": 57,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          65,
+          57
+        ],
+        "text": "68F200046"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_778.jpg",
+    "group_id": "ocr:50G01108",
+    "source_text": "50G01108",
+    "original_label": "50G 01108",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "a96b7cba5aff65b4117622823d1baae13d3eccc6c6e6f92052822f3e28251875",
+    "width": 31,
+    "height": 21,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          21
+        ],
+        "text": "50G01108"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_11.jpg",
+    "group_id": "ocr:30G06534",
+    "source_text": "30G06534",
+    "original_label": "30G 06534",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "063bda3d4da3b97d197f054ef200ca0612ff07de8a6c6905c370e6ede0ae670b",
+    "width": 76,
+    "height": 95,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          76,
+          95
+        ],
+        "text": "30G06534"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_192.jpg",
+    "group_id": "ocr:69F22140",
+    "source_text": "69F22140",
+    "original_label": "69F2 2140",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "0c05d465870b1c8648384fab9330477db74af8dd44a4aab8eec7dcffd96abf20",
+    "width": 83,
+    "height": 74,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          83,
+          74
+        ],
+        "text": "69F22140"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_958.jpg",
+    "group_id": "ocr:92C04039",
+    "source_text": "92C04039",
+    "original_label": "92C 04039",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "464e72f9acf9190e392eba48f5c55c87697b72ec05f2345f5119c8c6c3ab229e",
+    "width": 58,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          58,
+          20
+        ],
+        "text": "92C04039"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_861.jpg",
+    "group_id": "ocr:35398NQ",
+    "source_text": "35398NQ",
+    "original_label": "35 398NQ",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "3d8c5aa730a8a4ce35e6cd5ef0b43dfde04c5178e8e0bddcc7fe37d6767b3884",
+    "width": 39,
+    "height": 48,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          39,
+          48
+        ],
+        "text": "35398NQ"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_480.jpg",
+    "group_id": "ocr:60LD04247",
+    "source_text": "60LD04247",
+    "original_label": "60LD 04247",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "0eefb61240874ab81fd7b150a46805d2a5889cfb6bdc40d611d0f8117684e2d3",
+    "width": 44,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          44,
+          27
+        ],
+        "text": "60LD04247"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_304.jpg",
+    "group_id": "ocr:29A02013",
+    "source_text": "29A02013",
+    "original_label": "29A 02013",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "ca0e2c72dc3be3818affc32006cfe76aa7f523bff1a72588273cc6f1631ede59",
+    "width": 31,
+    "height": 22,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          22
+        ],
+        "text": "29A02013"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type5_130.jpg",
+    "group_id": "ocr:TM3997",
+    "source_text": "TM3997",
+    "original_label": "TM 3997",
+    "original_split": "val",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "bc1c62ccce4cc6e3d92336ff86796900e70ffae395458ba4b2400c3000e49430",
+    "width": 23,
+    "height": 12,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          23,
+          12
+        ],
+        "text": "TM3997"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_042.jpg",
+    "group_id": "ocr:29B101151",
+    "source_text": "29B101151",
+    "original_label": "29B1 01151",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "55fd965385d2fe7dcc158975575bc164fb4dc1f8813b1417771d1d72a7d54838",
+    "width": 37,
+    "height": 31,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          37,
+          31
+        ],
+        "text": "29B101151"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_334.jpg",
+    "group_id": "ocr:50F00182",
+    "source_text": "50F00182",
+    "original_label": "50F 00182",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "b544c781118a257ad18a8236b3ab8daacbae1d23ba4e780467567203854b5b78",
+    "width": 31,
+    "height": 17,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          17
+        ],
+        "text": "50F00182"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_302.jpg",
+    "group_id": "ocr:30E34411",
+    "source_text": "30E34411",
+    "original_label": "30E 34411",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "9f145654795b82d13b229c451b0f2967df54f105bc83191b29969c3ca262775f",
+    "width": 217,
+    "height": 47,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          217,
+          47
+        ],
+        "text": "30E34411"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_40.jpg",
+    "group_id": "ocr:64D121888",
+    "source_text": "64D121888",
+    "original_label": "64D1 21888",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "bf5ac419da02b5496b4b2414780f439a536274ff761b969498922d7349fc64cd",
+    "width": 71,
+    "height": 61,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          71,
+          61
+        ],
+        "text": "64D121888"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_436.jpg",
+    "group_id": "ocr:60A47279",
+    "source_text": "60A47279",
+    "original_label": "60A 47279",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "bb788b36c3df47e35681a90636f7991f1a00f0df65a471cd26272c68f9ede08f",
+    "width": 94,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          94,
+          28
+        ],
+        "text": "60A47279"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_054.jpg",
+    "group_id": "ocr:60N39832",
+    "source_text": "60N39832",
+    "original_label": "60N3 9832",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "9fc09d0cc48f79594cb2df0ac3fdfc1bcfb1ddd8009fc4b441684f613a3da549",
+    "width": 44,
+    "height": 38,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          44,
+          38
+        ],
+        "text": "60N39832"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_336.jpg",
+    "group_id": "ocr:15HC00320",
+    "source_text": "15HC00320",
+    "original_label": "15HC 00320",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "92ea45315b7c20821a38753f7d87e1061a16960e641c600e8d6da3f00925ab73",
+    "width": 40,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          40,
+          25
+        ],
+        "text": "15HC00320"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_167.jpg",
+    "group_id": "ocr:29A06242",
+    "source_text": "29A06242",
+    "original_label": "29A 06242",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "dbf75b9dbc011aa48becf4eb206bd55d843e5379280bc2e0da737d0c5a9ee035",
+    "width": 38,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          38,
+          26
+        ],
+        "text": "29A06242"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_456.jpg",
+    "group_id": "ocr:KV7939",
+    "source_text": "KV7939",
+    "original_label": "KV 7939",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "c78bd041ec109699db3359e2d7b81783d0d5479a3e9462136547a7645c5f8c7b",
+    "width": 45,
+    "height": 15,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          45,
+          15
+        ],
+        "text": "KV7939"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_004.jpg",
+    "group_id": "ocr:59A101297",
+    "source_text": "59A101297",
+    "original_label": "59A1 01297",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "a705161dbcd079acfe7143675d3e3ee80d396142b15380d516db9331b713a620",
+    "width": 34,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          34,
+          27
+        ],
+        "text": "59A101297"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_600.jpg",
+    "group_id": "ocr:29H90175",
+    "source_text": "29H90175",
+    "original_label": "29H 90175",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "a9bd16cebb91169487e5f31ae6b82d2318ebe9f9097b3311b43108570f4787c2",
+    "width": 30,
+    "height": 17,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          30,
+          17
+        ],
+        "text": "29H90175"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_19.jpg",
+    "group_id": "ocr:29H17054",
+    "source_text": "29H17054",
+    "original_label": "29H 17054",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "6580615da4a6322f0be26ee76b209e4a57b940cfe987ee83880c9a365de6e568",
+    "width": 143,
+    "height": 42,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          143,
+          42
+        ],
+        "text": "29H17054"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_388.jpg",
+    "group_id": "ocr:79N179117",
+    "source_text": "79N179117",
+    "original_label": "79N1 79117",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "47b11d56470dd852d76287c6566235da815d9f102638bbb8a6144377e33e3e08",
+    "width": 82,
+    "height": 71,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          82,
+          71
+        ],
+        "text": "79N179117"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_657.jpg",
+    "group_id": "ocr:77A08407",
+    "source_text": "77A08407",
+    "original_label": "77A 08407",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "eab23a3b5dbcac1e4f13ffe6fc3b9ba5a0f022ee76704d1dd3032a98c1a9d53c",
+    "width": 58,
+    "height": 29,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          58,
+          29
+        ],
+        "text": "77A08407"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_347.jpg",
+    "group_id": "ocr:59C409876",
+    "source_text": "59C409876",
+    "original_label": "59C4 09876",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "252b2b98b42d1cad8182df85dfc55d2602f5868efd2be2539b442610329d293d",
+    "width": 52,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          52,
+          51
+        ],
+        "text": "59C409876"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type3_914.jpg",
+    "group_id": "ocr:80LD0308",
+    "source_text": "80LD0308",
+    "original_label": "80LD 0308",
+    "original_split": "val",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "3df1f2c2d40c16a3223192a23889090965a33ee495a0372973f3c07161c6ab2b",
+    "width": 71,
+    "height": 21,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          71,
+          21
+        ],
+        "text": "80LD0308"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_991.jpg",
+    "group_id": "ocr:60A00538",
+    "source_text": "60A00538",
+    "original_label": "60A 00538",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "3fef9c827bddc7a070c23ba855c3e3ae908009913492c228daa6151a602ede13",
+    "width": 73,
+    "height": 52,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          73,
+          52
+        ],
+        "text": "60A00538"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type5_191.jpg",
+    "group_id": "ocr:BK6341",
+    "source_text": "BK6341",
+    "original_label": "BK 6341",
+    "original_split": "val",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "50abd9e05a06ab828c50ac0c1f1842df07e6c998660cb09ae7ac79521702b3e7",
+    "width": 47,
+    "height": 32,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          32
+        ],
+        "text": "BK6341"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_037.jpg",
+    "group_id": "ocr:60B100282",
+    "source_text": "60B100282",
+    "original_label": "60B1 00282",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "dae7671d03c19615d0cbe35f716974aa31e27cd89d4db704c98daef2eb685cd4",
+    "width": 39,
+    "height": 32,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          39,
+          32
+        ],
+        "text": "60B100282"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type7_328.jpg",
+    "group_id": "ocr:29B11861",
+    "source_text": "29B11861",
+    "original_label": "29B 11861",
+    "original_split": "val",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "ca67284ea80d9dbdf26535cfb5000f7714b45752bc3e11657ab890dd4adb84dc",
+    "width": 21,
+    "height": 14,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          21,
+          14
+        ],
+        "text": "29B11861"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_546.jpg",
+    "group_id": "ocr:30E19752",
+    "source_text": "30E19752",
+    "original_label": "30E 19752",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "aecb24f3efd55d4030bef6764fb20ec63f1a57a7c4caf103364a7b0c008660ad",
+    "width": 173,
+    "height": 60,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          173,
+          60
+        ],
+        "text": "30E19752"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_533.jpg",
+    "group_id": "ocr:71H88424",
+    "source_text": "71H88424",
+    "original_label": "71H8 8424",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "bc48e33b8c9b13e14d146343f91b28bbb8ef201e05b1fc68296d86d179f06e99",
+    "width": 74,
+    "height": 68,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          68
+        ],
+        "text": "71H88424"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type1_121.jpg",
+    "group_id": "ocr:30E32328",
+    "source_text": "30E32328",
+    "original_label": "30E 32328",
+    "original_split": "val",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "368475cb9ee8683926d4dbec1ca99cfd76021e63b52b4ed6855aa31f85fbdf79",
+    "width": 45,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          45,
+          26
+        ],
+        "text": "30E32328"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type2_060.jpg",
+    "group_id": "ocr:60F240751",
+    "source_text": "60F240751",
+    "original_label": "60F2 40751",
+    "original_split": "val",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "90d36aad5e4dc20f93378bfa35e4326b4d673cd232f2b6a766d34a00b61c6fc5",
+    "width": 41,
+    "height": 39,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          41,
+          39
+        ],
+        "text": "60F240751"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_550.jpg",
+    "group_id": "ocr:60MĐ100773",
+    "source_text": "60MĐ100773",
+    "original_label": "60MĐ1 00773",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "019cb53e26534aa0d5acbf24f1d4323a2b8731fb01c51fa38b5776bbb72269f0",
+    "width": 45,
+    "height": 46,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          45,
+          46
+        ],
+        "text": "60MĐ100773"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_915.jpg",
+    "group_id": "ocr:70CD00064",
+    "source_text": "70CD00064",
+    "original_label": "70CD 00064",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "9f43f1f544bef1d0f1f1e760a71da688e1003f910a4afc0d4eacd3c76fa51108",
+    "width": 41,
+    "height": 18,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          41,
+          18
+        ],
+        "text": "70CD00064"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_348.jpg",
+    "group_id": "ocr:AD5978",
+    "source_text": "AD5978",
+    "original_label": "AD 5978",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "ffc1f0400eced33e70be264860d2e1ecd22318c9bbfc5d8764685ee463d1168d",
+    "width": 72,
+    "height": 32,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          72,
+          32
+        ],
+        "text": "AD5978"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_029.jpg",
+    "group_id": "ocr:72A10154",
+    "source_text": "72A10154",
+    "original_label": "72A1 0154",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "7575b68b727a41883bda33f6d87a58eb64aaed703445bddb800d4a4c95ceb09f",
+    "width": 48,
+    "height": 58,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          48,
+          58
+        ],
+        "text": "72A10154"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type7_497.jpg",
+    "group_id": "ocr:50H39499",
+    "source_text": "50H39499",
+    "original_label": "50H 39499",
+    "original_split": "val",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "3bd7765726b91ad54fc6d9112a9b9ba6742c243032f059eb97a5fd5fe90b308f",
+    "width": 19,
+    "height": 15,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          19,
+          15
+        ],
+        "text": "50H39499"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_97.jpg",
+    "group_id": "ocr:89A09096",
+    "source_text": "89A09096",
+    "original_label": "89A 09096",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "b0ee682559efbdc61175ac1f9532519aaf8d098ce185ad2ec353bcad7b386cf9",
+    "width": 106,
+    "height": 91,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          106,
+          91
+        ],
+        "text": "89A09096"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_209.jpg",
+    "group_id": "ocr:59P197255",
+    "source_text": "59P197255",
+    "original_label": "59P1 97255",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "04e6e35e7b7575ee26f85db2596d6c61b42ef586b0ccf66c0eed9274dda81c42",
+    "width": 81,
+    "height": 71,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          81,
+          71
+        ],
+        "text": "59P197255"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_879.jpg",
+    "group_id": "ocr:69A00250",
+    "source_text": "69A00250",
+    "original_label": "69A 00250",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "851b3c5946b3310557f49335fda6022ea24f3022fd88b92ec33371a38a703f4c",
+    "width": 49,
+    "height": 40,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          49,
+          40
+        ],
+        "text": "69A00250"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_694.jpg",
+    "group_id": "ocr:61L68027",
+    "source_text": "61L68027",
+    "original_label": "61L6 8027",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "0d483beb5f789318a6c75b59d4b59ce93f23b2c98343e6b1da8a1484de893eba",
+    "width": 31,
+    "height": 39,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          39
+        ],
+        "text": "61L68027"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_425.jpg",
+    "group_id": "ocr:29LD31562",
+    "source_text": "29LD31562",
+    "original_label": "29LD 31562",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "d4e41320ab88be74cb0610d2fd728a5c2100ab1985ff90c0d725f8c1bd3507cf",
+    "width": 44,
+    "height": 32,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          44,
+          32
+        ],
+        "text": "29LD31562"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_771.jpg",
+    "group_id": "ocr:72A00098",
+    "source_text": "72A00098",
+    "original_label": "72A 00098",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "3c78fe1950c97364de105b64e8e009e4bebb1ada0fc6c70d085e5b8adcd0a3a1",
+    "width": 84,
+    "height": 38,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          84,
+          38
+        ],
+        "text": "72A00098"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type5_154.jpg",
+    "group_id": "ocr:TM3434",
+    "source_text": "TM3434",
+    "original_label": "TM 3434",
+    "original_split": "val",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "74da36f64ef53d9c1cee71c920c6b7719890f5021b60ddd80ec166e42735ff9c",
+    "width": 16,
+    "height": 8,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          16,
+          8
+        ],
+        "text": "TM3434"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type6_077.jpg",
+    "group_id": "ocr:79A100021",
+    "source_text": "79A100021",
+    "original_label": "79A1 00021",
+    "original_split": "val",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "d1118f32f06721c3a058d17f6ceca8794a8e096e3dacc18349df67c14b4f0902",
+    "width": 34,
+    "height": 23,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          34,
+          23
+        ],
+        "text": "79A100021"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_034.jpg",
+    "group_id": "ocr:99E01017",
+    "source_text": "99E01017",
+    "original_label": "99E 01017",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "c63c2dd8c96059202d7bdb9da6e8f8f38943e4b9a10a4bbd5ab4fa12064cb992",
+    "width": 23,
+    "height": 18,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          23,
+          18
+        ],
+        "text": "99E01017"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_139.jpg",
+    "group_id": "ocr:89A10429",
+    "source_text": "89A10429",
+    "original_label": "89A 10429",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "58d4da38caffec1908a2c914dbe420824ad2a3d0a8d2a9f45f45466c9d9121a0",
+    "width": 226,
+    "height": 49,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          226,
+          49
+        ],
+        "text": "89A10429"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_510.jpg",
+    "group_id": "ocr:59C242200",
+    "source_text": "59C242200",
+    "original_label": "59C2 42200",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "a64782c7fdcd99c440bb95cc897d9fa10f42ef9546948605789ab31a1fb884a4",
+    "width": 74,
+    "height": 66,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          66
+        ],
+        "text": "59C242200"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_601.jpg",
+    "group_id": "ocr:51D34931",
+    "source_text": "51D34931",
+    "original_label": "51D 34931",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "ccb4c454cbb6d2711abdc8b56ea7cebd4dab5564b56a23b7192446421add894a",
+    "width": 25,
+    "height": 13,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          25,
+          13
+        ],
+        "text": "51D34931"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_550.jpg",
+    "group_id": "ocr:68B125140",
+    "source_text": "68B125140",
+    "original_label": "68B1 25140",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "0b530d5e258dcf6b3d1f81ac19ad60c65d258c272aa30a43e483b78bbeb2267c",
+    "width": 71,
+    "height": 64,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          71,
+          64
+        ],
+        "text": "68B125140"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_360.jpg",
+    "group_id": "ocr:50LD19389",
+    "source_text": "50LD19389",
+    "original_label": "50LD 19389",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "ff35fdccc0dda6e62a5732f86b7fe067fbf876cf7f5e7e5879db93c3c560545b",
+    "width": 83,
+    "height": 46,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          83,
+          46
+        ],
+        "text": "50LD19389"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_281.jpg",
+    "group_id": "ocr:80A00850",
+    "source_text": "80A00850",
+    "original_label": "80A 00850",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "deca9ad5eb4d54a0967b19ff5c927aae550cf713a284b82aa7fa9390af68491f",
+    "width": 24,
+    "height": 11,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          24,
+          11
+        ],
+        "text": "80A00850"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_228.jpg",
+    "group_id": "ocr:TC3477",
+    "source_text": "TC3477",
+    "original_label": "TC 3477",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "9cef0e28c1d470427f7978e01f31778addc8b8f9a0bb859c951275eba311734a",
+    "width": 66,
+    "height": 38,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          66,
+          38
+        ],
+        "text": "TC3477"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type6_041.jpg",
+    "group_id": "ocr:60A100092",
+    "source_text": "60A100092",
+    "original_label": "60A1 00092",
+    "original_split": "train",
+    "source_subset": "type6",
+    "input_kind": "plate_crop",
+    "image_sha256": "cce89f6e18414c2ca8bd3a3cedfbf7ef27c30463e601c06ac211ababb64f09d8",
+    "width": 52,
+    "height": 44,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          52,
+          44
+        ],
+        "text": "60A100092"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_987.jpg",
+    "group_id": "ocr:60C54334",
+    "source_text": "60C54334",
+    "original_label": "60C 54334",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "4b36257b33288ef4caf5a386d344645a83a893d56418f42d4e9cc50bcc2086ee",
+    "width": 29,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          29,
+          19
+        ],
+        "text": "60C54334"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_483.jpg",
+    "group_id": "ocr:30F32598",
+    "source_text": "30F32598",
+    "original_label": "30F 32598",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "49dbca325c6efeaa5851fe81bbf646a6e3582cab5f564eb04802c53346a97fcb",
+    "width": 127,
+    "height": 50,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          127,
+          50
+        ],
+        "text": "30F32598"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_55.jpg",
+    "group_id": "ocr:53R88556",
+    "source_text": "53R88556",
+    "original_label": "53R8 8556",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "7f53b8d11d3c9d94346af7b94f2b7329c6fa2d62889c5be715a524d7deb85412",
+    "width": 75,
+    "height": 67,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          75,
+          67
+        ],
+        "text": "53R88556"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_470.jpg",
+    "group_id": "ocr:52M7812",
+    "source_text": "52M7812",
+    "original_label": "52M 7812",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "75e721b54124a801485d89273e9c94a85f1ba7b9a96e053602aeef8537fae459",
+    "width": 54,
+    "height": 18,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          54,
+          18
+        ],
+        "text": "52M7812"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type2_116.jpg",
+    "group_id": "ocr:60F122627",
+    "source_text": "60F122627",
+    "original_label": "60F1 22627",
+    "original_split": "val",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "1e2cd6b99e18b9ad7c9c5e84d54626576b2b29970bbd007312305ecb0280e886",
+    "width": 32,
+    "height": 43,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          32,
+          43
+        ],
+        "text": "60F122627"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_067.jpg",
+    "group_id": "ocr:41MĐ100761",
+    "source_text": "41MĐ100761",
+    "original_label": "41MĐ1 00761",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "6451cfe60c5c9990992d2210d138a7c2596fb203addf7beec0eddfb3cdc989cf",
+    "width": 42,
+    "height": 34,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          42,
+          34
+        ],
+        "text": "41MĐ100761"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_850.jpg",
+    "group_id": "ocr:29A02740",
+    "source_text": "29A02740",
+    "original_label": "29A 02740",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "f3a11832213a522b79a239843e651fd65c86e8e152bffcc99a71f4eef26edcd0",
+    "width": 66,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          66,
+          20
+        ],
+        "text": "29A02740"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_283.jpg",
+    "group_id": "ocr:KP4372",
+    "source_text": "KP4372",
+    "original_label": "KP 4372",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "0450db993420973e6c77ac700bfc16a8d7b174f54e3355966332f676bb8be64c",
+    "width": 47,
+    "height": 48,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          48
+        ],
+        "text": "KP4372"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_941.jpg",
+    "group_id": "ocr:29E00940",
+    "source_text": "29E00940",
+    "original_label": "29E 00940",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "4fb64e0890867910b7e343ff15030c5b27d64a4d54d970a6a82833454804934b",
+    "width": 21,
+    "height": 16,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          21,
+          16
+        ],
+        "text": "29E00940"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_507.jpg",
+    "group_id": "ocr:89A18577",
+    "source_text": "89A18577",
+    "original_label": "89A 18577",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "b02e21ea481b5a5daeef4837c76ae90a8f24479d32e1833de28b8ffddc4c3696",
+    "width": 192,
+    "height": 51,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          192,
+          51
+        ],
+        "text": "89A18577"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_400.jpg",
+    "group_id": "ocr:59T186782",
+    "source_text": "59T186782",
+    "original_label": "59T1 86782",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "1e2df2761fb7bde292391ed2605fcbec83444fdeb95af27d3902969d0a1918c8",
+    "width": 74,
+    "height": 64,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          74,
+          64
+        ],
+        "text": "59T186782"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type1_841.jpg",
+    "group_id": "ocr:51F28148",
+    "source_text": "51F28148",
+    "original_label": "51F 28148",
+    "original_split": "val",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "60a2024232798f428305d87fc1c73fe321648cdf46f6cb152efa3d8b934cc12d",
+    "width": 43,
+    "height": 41,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          43,
+          41
+        ],
+        "text": "51F28148"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_274.jpg",
+    "group_id": "ocr:60F413002",
+    "source_text": "60F413002",
+    "original_label": "60F4 13002",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "bd8ae0dd91d51914feafe87fc8dc97d62eae9b1fc77e654032a2528ba192ea74",
+    "width": 50,
+    "height": 49,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          50,
+          49
+        ],
+        "text": "60F413002"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_814.jpg",
+    "group_id": "ocr:79LD00085",
+    "source_text": "79LD00085",
+    "original_label": "79LD 00085",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "571f5ab6f09ad0b27e0b5a5c7ee87ea019e04d49ad0938f61422c41fc419d301",
+    "width": 31,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          31,
+          24
+        ],
+        "text": "79LD00085"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_874.jpg",
+    "group_id": "ocr:29A03124",
+    "source_text": "29A03124",
+    "original_label": "29A 03124",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "a2e577286354acd3d23b14f4408923368172f900f5d7b26a5e6c301c1a8beddb",
+    "width": 59,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          59,
+          20
+        ],
+        "text": "29A03124"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_393.jpg",
+    "group_id": "ocr:QH3299",
+    "source_text": "QH3299",
+    "original_label": "QH 3299",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "df6be5166f3c095fb02e1b37e6ed50dde62b6bfd1e2bf1429368f2f71f64356f",
+    "width": 35,
+    "height": 16,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          35,
+          16
+        ],
+        "text": "QH3299"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_857.jpg",
+    "group_id": "ocr:69H02034",
+    "source_text": "69H02034",
+    "original_label": "69H 02034",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "04ce2fa0f530d69d3c1f5661c3fedc83adf0f616b324e4c6942e6d4659cb85a9",
+    "width": 55,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          55,
+          24
+        ],
+        "text": "69H02034"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_531.jpg",
+    "group_id": "ocr:30F36127",
+    "source_text": "30F36127",
+    "original_label": "30F 36127",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "fa22ab49dd1454a64ac51f06f6d7e218feaa167d04956722d9ba947c4a8ef515",
+    "width": 146,
+    "height": 100,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          146,
+          100
+        ],
+        "text": "30F36127"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_570.jpg",
+    "group_id": "ocr:51H49707",
+    "source_text": "51H49707",
+    "original_label": "51H4 9707",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "65394eb928ba6903f2f7ae31861fbfddb91b6a81fd641c345ba11039a86c3b0a",
+    "width": 67,
+    "height": 54,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          67,
+          54
+        ],
+        "text": "51H49707"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_051.jpg",
+    "group_id": "ocr:30K60668",
+    "source_text": "30K60668",
+    "original_label": "30K 60668",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "826562f190485a79d897ab6ea7105f5bd08f9f5b9908528e86b0a29778ff4565",
+    "width": 71,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          71,
+          28
+        ],
+        "text": "30K60668"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_196.jpg",
+    "group_id": "ocr:60AA42350",
+    "source_text": "60AA42350",
+    "original_label": "60AA 42350",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "cdf47b2043d9054f3f0ae47b1b9aaa2cdf7bf53b70a233f86458177bc01b43a9",
+    "width": 33,
+    "height": 41,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          33,
+          41
+        ],
+        "text": "60AA42350"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_517.jpg",
+    "group_id": "ocr:60MĐ101563",
+    "source_text": "60MĐ101563",
+    "original_label": "60MĐ1 01563",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "e436354d7aa3e8768e6ac01943227ebba3330a50de8edfacbe5fc396a9ae9356",
+    "width": 60,
+    "height": 50,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          60,
+          50
+        ],
+        "text": "60MĐ101563"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_851.jpg",
+    "group_id": "ocr:29A02742",
+    "source_text": "29A02742",
+    "original_label": "29A 02742",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "2ba9b2b4f94870da483bf99c52601ca3dfdd40b0e69ea953b804d5a220f318d2",
+    "width": 34,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          34,
+          27
+        ],
+        "text": "29A02742"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_065.jpg",
+    "group_id": "ocr:BT5644",
+    "source_text": "BT5644",
+    "original_label": "BT 5644",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "8f61e585837614b82c8b9b0d366969a811020318c2ff5c1d31c0f15d9ad6e53b",
+    "width": 20,
+    "height": 10,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          20,
+          10
+        ],
+        "text": "BT5644"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_029.jpg",
+    "group_id": "ocr:29B40064",
+    "source_text": "29B40064",
+    "original_label": "29B 40064",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "9f046d7e0480f581d6db23ac51859722f7b054bda953c5cb6e7ad1d7bb587e72",
+    "width": 30,
+    "height": 20,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          30,
+          20
+        ],
+        "text": "29B40064"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_265.jpg",
+    "group_id": "ocr:30G25495",
+    "source_text": "30G25495",
+    "original_label": "30G 25495",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "6799d0d003709b3087e82b1a77af6047bdb6f400d5a6638a9421bcbb8c308a14",
+    "width": 174,
+    "height": 52,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          174,
+          52
+        ],
+        "text": "30G25495"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_56.jpg",
+    "group_id": "ocr:59M160077",
+    "source_text": "59M160077",
+    "original_label": "59M1 60077",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "28428efd86620a662e5b5477992d241f5970c82cf0d388bdc1f631d483791613",
+    "width": 82,
+    "height": 71,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          82,
+          71
+        ],
+        "text": "59M160077"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_798.jpg",
+    "group_id": "ocr:51K64995",
+    "source_text": "51K64995",
+    "original_label": "51K 64995",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "5357a6d2fe0e9a360cbd1f35299276c4caa2e703ea5693bd31ad5dcfc339e749",
+    "width": 40,
+    "height": 16,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          40,
+          16
+        ],
+        "text": "51K64995"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_873.jpg",
+    "group_id": "ocr:60F263571",
+    "source_text": "60F263571",
+    "original_label": "60F2 63571",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "a30cee23c160f45b0dec35a3d89cc80519fcb9b5df215c68e9594ba6a1a46210",
+    "width": 35,
+    "height": 31,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          35,
+          31
+        ],
+        "text": "60F263571"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_504.jpg",
+    "group_id": "ocr:29LD4867",
+    "source_text": "29LD4867",
+    "original_label": "29LD 4867",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "beaa0ee38e917ac5e98383c5ade839b94d1d38805a52be91bcb2298d6f4d1539",
+    "width": 55,
+    "height": 23,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          55,
+          23
+        ],
+        "text": "29LD4867"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_829.jpg",
+    "group_id": "ocr:60A00405",
+    "source_text": "60A00405",
+    "original_label": "60A 00405",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "5af27c1cfc99cb58e0756335c4f3bc028b5ed0d715ea6a19902addf4a472f8a8",
+    "width": 50,
+    "height": 36,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          50,
+          36
+        ],
+        "text": "60A00405"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_399.jpg",
+    "group_id": "ocr:QH5631",
+    "source_text": "QH5631",
+    "original_label": "QH 5631",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "9809e98aca671475b3fc1b09a9410f9822ded2bc5bdc71559e5ec056374fd893",
+    "width": 18,
+    "height": 10,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          18,
+          10
+        ],
+        "text": "QH5631"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_385.jpg",
+    "group_id": "ocr:50E06949",
+    "source_text": "50E06949",
+    "original_label": "50E 06949",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "b9ac275def49e270d6251fe892de325dd170d3f1c6eb3f3d2df15db9c35f692c",
+    "width": 48,
+    "height": 38,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          48,
+          38
+        ],
+        "text": "50E06949"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_22.jpg",
+    "group_id": "ocr:30F21950",
+    "source_text": "30F21950",
+    "original_label": "30F 21950",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "fe0fb1e49c107fe25a2bb549f35d796fdabf618463a6a72869efce04b9684b90",
+    "width": 176,
+    "height": 41,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          176,
+          41
+        ],
+        "text": "30F21950"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_238.jpg",
+    "group_id": "ocr:59P232334",
+    "source_text": "59P232334",
+    "original_label": "59P2 32334",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "df87651e0c631f04ecf18c4da6a661aa29ae8fa77e44bdf8611482be12e5097f",
+    "width": 78,
+    "height": 69,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          78,
+          69
+        ],
+        "text": "59P232334"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_606.jpg",
+    "group_id": "ocr:30K81220",
+    "source_text": "30K81220",
+    "original_label": "30K 81220",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "f5c6fcadd0389fb24ad11388e315484bcaea675569a082cc3b62d6785bf0de94",
+    "width": 77,
+    "height": 19,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          77,
+          19
+        ],
+        "text": "30K81220"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_381.jpg",
+    "group_id": "ocr:60676HL",
+    "source_text": "60676HL",
+    "original_label": "60 676HL",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "59b0a833d338f3e71fdb382832f46540a0675fa7c605178cc85bde4d5b1fa19e",
+    "width": 41,
+    "height": 30,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          41,
+          30
+        ],
+        "text": "60676HL"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_715.jpg",
+    "group_id": "ocr:60MĐ101044",
+    "source_text": "60MĐ101044",
+    "original_label": "60MĐ1 01044",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "9d6028d31b0ff32c0989d2ea9223ce55e180c7b74e9c4eba383732f7e4506b30",
+    "width": 45,
+    "height": 40,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          45,
+          40
+        ],
+        "text": "60MĐ101044"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_025.jpg",
+    "group_id": "ocr:51A3949",
+    "source_text": "51A3949",
+    "original_label": "51A 3949",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "f99fd1c3be7d3dcddc80b8494d2ca95bcd914ca6a596f02072b48fb876a06077",
+    "width": 78,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          78,
+          26
+        ],
+        "text": "51A3949"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_115.jpg",
+    "group_id": "ocr:TC3429",
+    "source_text": "TC3429",
+    "original_label": "TC 3429",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "563638479446d94bec7d6921a010bfafffeadb43538aefb4b73eaa8f71e182a1",
+    "width": 27,
+    "height": 11,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          27,
+          11
+        ],
+        "text": "TC3429"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type7_150.jpg",
+    "group_id": "ocr:43A28930",
+    "source_text": "43A28930",
+    "original_label": "43A 28930",
+    "original_split": "val",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "75decfeb890a20958846e29aa527f845cf1888905dc5cc3fde732009652525f4",
+    "width": 19,
+    "height": 12,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          19,
+          12
+        ],
+        "text": "43A28930"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/car_171.jpg",
+    "group_id": "ocr:14A43441",
+    "source_text": "14A43441",
+    "original_label": "14A 43441",
+    "original_split": "val",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "d78b1299eb4e91154f8557034213fd176529b277fa42466a9304566bc5a9a359",
+    "width": 196,
+    "height": 56,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          196,
+          56
+        ],
+        "text": "14A43441"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/mb_404.jpg",
+    "group_id": "ocr:59E125297",
+    "source_text": "59E125297",
+    "original_label": "59E1 25297",
+    "original_split": "val",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "dfa101ffeb1a369671ccba970bfb7d03439ac99b8915128c2b27d31a8f198ea4",
+    "width": 81,
+    "height": 71,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          81,
+          71
+        ],
+        "text": "59E125297"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_735.jpg",
+    "group_id": "ocr:97A06014",
+    "source_text": "97A06014",
+    "original_label": "97A 06014",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "483961fa7fe0f8284740252dc2cc68284cddb5550bc9ae084484b0c6f1ba6733",
+    "width": 44,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          44,
+          26
+        ],
+        "text": "97A06014"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_638.jpg",
+    "group_id": "ocr:60AL02746",
+    "source_text": "60AL02746",
+    "original_label": "60AL 02746",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "bb264c60b9a6745cc6ea876355150a902709b0569848ffbde689a687912ccc48",
+    "width": 47,
+    "height": 43,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          47,
+          43
+        ],
+        "text": "60AL02746"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_653.jpg",
+    "group_id": "ocr:68HC00059",
+    "source_text": "68HC00059",
+    "original_label": "68HC 00059",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "16df5e986a01779e07fed86545bf0601124d86ed1f87d77aa77f3c789b447e74",
+    "width": 76,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          76,
+          27
+        ],
+        "text": "68HC00059"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_207.jpg",
+    "group_id": "ocr:89A00699",
+    "source_text": "89A00699",
+    "original_label": "89A 00699",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "cb38f050d1cedf0f83813b00fb6c5cc614c51cfcbac2d0ba2d496c3e6727cb67",
+    "width": 78,
+    "height": 32,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          78,
+          32
+        ],
+        "text": "89A00699"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_391.jpg",
+    "group_id": "ocr:KP3914",
+    "source_text": "KP3914",
+    "original_label": "KP 3914",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "42d8cc580fd8acc444e25070d91086f3e99f89a069beb5724db0a02e9436fecd",
+    "width": 38,
+    "height": 14,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          38,
+          14
+        ],
+        "text": "KP3914"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_235.jpg",
+    "group_id": "ocr:50H37194",
+    "source_text": "50H37194",
+    "original_label": "50H 37194",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "c83e66fbdffa3809de4136763fd679ce16e9478d4267194064533c9b44f7adda",
+    "width": 55,
+    "height": 42,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          55,
+          42
+        ],
+        "text": "50H37194"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_383.jpg",
+    "group_id": "ocr:30F65939",
+    "source_text": "30F65939",
+    "original_label": "30F 65939",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "1d4375973930820d41d20771c82378ac97548a709b836259bd91e697becfd709",
+    "width": 190,
+    "height": 66,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          190,
+          66
+        ],
+        "text": "30F65939"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_375.jpg",
+    "group_id": "ocr:59F154573",
+    "source_text": "59F154573",
+    "original_label": "59F1 54573",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "073953e68b498dc8ff9b0b52659995825322ed4d1dc9b65751f6cc5b05f06d18",
+    "width": 77,
+    "height": 66,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          77,
+          66
+        ],
+        "text": "59F154573"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_876.jpg",
+    "group_id": "ocr:51A29571",
+    "source_text": "51A29571",
+    "original_label": "51A 29571",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "f8b2b680ed759b27a7a5c76aea2ffab7ec47f54010735ab5f1a11c7eafd675e6",
+    "width": 67,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          67,
+          24
+        ],
+        "text": "51A29571"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type2_953.jpg",
+    "group_id": "ocr:60B138519",
+    "source_text": "60B138519",
+    "original_label": "60B1 38519",
+    "original_split": "train",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "bed9c3423179bf84fb972678828b03bd4895604bf97cc41de4a36e893a30b70d",
+    "width": 43,
+    "height": 47,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          43,
+          47
+        ],
+        "text": "60B138519"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_063.jpg",
+    "group_id": "ocr:50TĐ03042",
+    "source_text": "50TĐ03042",
+    "original_label": "50TĐ 03042",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "53c8809f61b94d2ced50ed8f5d9e2823d7ce797b8ca85c9edd8ad464c1d167ba",
+    "width": 56,
+    "height": 27,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          56,
+          27
+        ],
+        "text": "50TĐ03042"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type4_577.jpg",
+    "group_id": "ocr:60A00301",
+    "source_text": "60A00301",
+    "original_label": "60A 00301",
+    "original_split": "train",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "2e2c22778b0e2c6227bf63a0237d32e598a49242ed97d8a04639a524dc98146b",
+    "width": 67,
+    "height": 43,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          67,
+          43
+        ],
+        "text": "60A00301"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_044.jpg",
+    "group_id": "ocr:AM1095",
+    "source_text": "AM1095",
+    "original_label": "AM 1095",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "54ad3689d284bc89b9b97b768ba54964fb1d2edce2f04dda640ae26329f2e418",
+    "width": 32,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          32,
+          25
+        ],
+        "text": "AM1095"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_640.jpg",
+    "group_id": "ocr:51G78449",
+    "source_text": "51G78449",
+    "original_label": "51G 78449",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "771cfcf7823dcccdeb2e82f4685c7c4dfdeb56225b7038d605fe5c55967df0af",
+    "width": 24,
+    "height": 24,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          24,
+          24
+        ],
+        "text": "51G78449"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_263.jpg",
+    "group_id": "ocr:30F20784",
+    "source_text": "30F20784",
+    "original_label": "30F 20784",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "08b94e094cb818bb302721ebe556564e90687aeeecd6e0927405cd25b19236dd",
+    "width": 188,
+    "height": 50,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          188,
+          50
+        ],
+        "text": "30F20784"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/mb_549.jpg",
+    "group_id": "ocr:59C162293",
+    "source_text": "59C162293",
+    "original_label": "59C1 62293",
+    "original_split": "train",
+    "source_subset": "mb",
+    "input_kind": "plate_crop",
+    "image_sha256": "5fc24500a17889be82bb13ca0050bb9d32ecbb74003b617d6c4ec6058b3be1db",
+    "width": 85,
+    "height": 77,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          85,
+          77
+        ],
+        "text": "59C162293"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type1_442.jpg",
+    "group_id": "ocr:60C45130",
+    "source_text": "60C45130",
+    "original_label": "60C 45130",
+    "original_split": "train",
+    "source_subset": "type1",
+    "input_kind": "plate_crop",
+    "image_sha256": "328f4403f95654ac22ac0535b2f12e7cccdf0e420fd62f78a529857e53166962",
+    "width": 56,
+    "height": 26,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          56,
+          26
+        ],
+        "text": "60C45130"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type2_396.jpg",
+    "group_id": "ocr:67B112173",
+    "source_text": "67B112173",
+    "original_label": "67B1 12173",
+    "original_split": "val",
+    "source_subset": "type2",
+    "input_kind": "plate_crop",
+    "image_sha256": "fa1dc8449f79020db1d66ebe447b847e214f48c01157c3673d8277b0da969b16",
+    "width": 35,
+    "height": 28,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          35,
+          28
+        ],
+        "text": "67B112173"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type3_667.jpg",
+    "group_id": "ocr:68HC00068",
+    "source_text": "68HC00068",
+    "original_label": "68HC 00068",
+    "original_split": "train",
+    "source_subset": "type3",
+    "input_kind": "plate_crop",
+    "image_sha256": "1f2bfb86199da67e6c13a0c4292cb6743d497103d41c129847812b90f5e98a9d",
+    "width": 68,
+    "height": 21,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          68,
+          21
+        ],
+        "text": "68HC00068"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/val/type4_772.jpg",
+    "group_id": "ocr:72A00192",
+    "source_text": "72A00192",
+    "original_label": "72A 00192",
+    "original_split": "val",
+    "source_subset": "type4",
+    "input_kind": "plate_crop",
+    "image_sha256": "55cf944683beb02a83e3ec3fc3438a21a867f27a4506554a9bc8385b43c20610",
+    "width": 29,
+    "height": 25,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          29,
+          25
+        ],
+        "text": "72A00192"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type5_355.jpg",
+    "group_id": "ocr:QA6388",
+    "source_text": "QA6388",
+    "original_label": "QA 6388",
+    "original_split": "train",
+    "source_subset": "type5",
+    "input_kind": "plate_crop",
+    "image_sha256": "085c366372576747b3c7d3d0633114e5ffcd479eb0b3ded1c3445f9362e64c43",
+    "width": 32,
+    "height": 18,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          32,
+          18
+        ],
+        "text": "QA6388"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/type7_779.jpg",
+    "group_id": "ocr:51H05333",
+    "source_text": "51H05333",
+    "original_label": "51H 05333",
+    "original_split": "train",
+    "source_subset": "type7",
+    "input_kind": "plate_crop",
+    "image_sha256": "ba761638ae4944ee9cdfa0b917db559b331b0db4d1b304e5a2e20113c4e0df07",
+    "width": 36,
+    "height": 22,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          36,
+          22
+        ],
+        "text": "51H05333"
+      }
+    ],
+    "split": "validation"
+  },
+  {
+    "image": "../raw/wirqhuy-ocr/lp_ocr_dataset_vi/imgs/train/car_528.jpg",
+    "group_id": "ocr:30E54093",
+    "source_text": "30E54093",
+    "original_label": "30E 54093",
+    "original_split": "train",
+    "source_subset": "car",
+    "input_kind": "plate_crop",
+    "image_sha256": "66dfbca97886eed99ac7b33ce93bc027f13f1c37698a9267474ef837f623e59f",
+    "width": 80,
+    "height": 117,
+    "plates": [
+      {
+        "bbox": [
+          0,
+          0,
+          80,
+          117
+        ],
+        "text": "30E54093"
+      }
+    ],
+    "split": "validation"
+  }
+]

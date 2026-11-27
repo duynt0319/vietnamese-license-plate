@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+tmp/
+~$*
+
+# Kết quả smoke test cục bộ, không phải số liệu nộp
+/results/smoke/
+
+# Tài liệu học phần và ghi chú agent, không thuộc bài nộp
+/Bài học/
+/AGENTS.md
+/Hướng dẫn Dự án nhóm.pdf
+/docs/AGENT_BIEN_SO_VIET_NAM.md
+
+# Archive trùng hoặc nguồn dữ liệu đã ngừng dùng
+/data/raw/Vietnam License plate.v1i.voc.zip
+/data/raw/wirqhuy-ocr.zip

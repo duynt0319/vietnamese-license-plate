@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "train": 4585,
+    "validation": 983,
+    "test": 980
+  },
+  "checks": "Explicit groups, exact hashes, labeled plate identities",
+  "limitations": "Near duplicates and incorrect/missing group metadata still require manual review"
+}

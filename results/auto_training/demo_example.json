@@ -1,0 +1,8 @@
+{
+  "source": "C:\\Work-Space\\FSB\\Image and Video Processing\\data\\raw\\wirqhuy-ocr\\lp_ocr_dataset_vi\\imgs\\train\\type4_694.jpg",
+  "source_split": "validation",
+  "scope": "crop",
+  "text": "60A00986",
+  "model_loaded": true,
+  "chosen_for_demo": "A single validation example; aggregate results include all selected images."
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "single user-supplied full-scene development image",
+  "image": "C:\\Users\\viktor.duy\\Downloads\\VNLP_detection\\detection\\two_rows\\9_572_0_36A44114_167_235_223_291.jpg",
+  "image_sha256": "dfb3445f808c87d1dcd02a993c32dde10cc96c34523677b52e4ca0ffbfd889f4",
+  "reference_bbox": [
+    167,
+    235,
+    223,
+    291
+  ],
+  "reference_status": "Source filename annotation checked visually; single-image development diagnostic only",
+  "before": {
+    "candidates": 8,
+    "best_iou": 0.05525991189427313,
+    "source_sha256": "2ed2f985301651144ec6c59e1d01bde3c22dce3cade7b1fc6f57c33b25f966b1"
+  },
+  "after": {
+    "candidates": 1,
+    "best_iou": 0.9319213313161876,
+    "source_sha256": "8647af02ba462703b46d9355fc2a93feba5b4f34b927e9ec7c714d68abfe0b36",
+    "ocr": [
+      "36A44114"
+    ]
+  },
+  "model_sha256": "f01add8e86465a3669a2ff6c5ab412d941b2bd0e780bd9b3d7a38f5b2c993a24",
+  "derived_cases": [
+    {
+      "case": "half_size",
+      "count": 1,
+      "best_iou": 0.5835101545923007
+    },
+    {
+      "case": "larger",
+      "count": 1,
+      "best_iou": 0.942728880424432
+    },
+    {
+      "case": "darker",
+      "count": 1,
+      "best_iou": 0.9319213313161876
+    },
+    {
+      "case": "brighter",
+      "count": 1,
+      "best_iou": 0.9482758620689655
+    }
+  ],
+  "notes": [
+    "Parameters were developed using this image; not an independent validation/test benchmark.",
+    "Derived resize/brightness cases share the same scene and are not independent samples.",
+    "Filename coordinates are used only to score outputs after detection, never as detector input.",
+    "Only the supplied file was read from the external folder; no old dataset was imported.",
+    "SVM checkpoint, recognition implementation and pretrained method are unchanged."
+  ]
+}
